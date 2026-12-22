@@ -4,6 +4,12 @@ This folder is the log of all work on the project. Analysts, auditors and every 
 
 Everything in this folder is visible to anyone who can read the repository. None of it is built into the website, deployed, included in the released zip, or shown to users of the website.
 
+## The first rule
+
+**Every action that any agent takes is permanent, important and impactful, and is taken with due gravity. A change is made on a branch, in the files where it belongs. No agent creates an extra directory or a copy of the website to try or preview a change.** This rule governs all the rules below.
+
+Working in a clone of the repository, as the cloud analysts do, is the established workflow: the work is committed on its branch there and pushed to GitHub.
+
 ## Where to write
 
 | Kind of work | Location |
@@ -33,6 +39,10 @@ Within a book's folder:
 - **Work on one book** is done on that book's branch, such as `pass3-john`, made from the pass branch. The analyst writes only in that book's folder. The branch is merged into the pass branch when the book is done.
 - **Material that concerns the whole pass** (instructions, specification, facts) is committed on the pass branch itself, such as `pass3`.
 - **`main`** receives the pass branch when the pass is complete. Nothing is written on `main` directly.
+
+The laptop holds two working folders and no others: `holy-bible-matrix-content` for text and content, which includes everything in this folder, and `holy-bible-matrix-site` for website features and their preview. Never create another folder, worktree or copy of the repository or the website there, for any purpose. See [Two working folders](../README.md#two-working-folders).
+
+All work in the repository is permanent work, committed on its branch. By-products such as test downloads and build output never enter either laptop folder; agents keep them in the operating system's temporary directory. The [repository layout](../README.md#repository-layout) lists every item that may exist at the top level; nothing else may be added there.
 
 Before writing, run `git branch --show-current` and confirm that the branch is the right one. The full scheme is in the [repository README](../README.md#branches).
 

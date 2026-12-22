@@ -194,3 +194,5 @@ window.lkBack=function(){const a=load();if(a.length<2){const L=layer();if(L&&L.i
  if(tp===cur)location.hash=t.u.slice(tp.length)||'#';else location.href=t.u};
 record();restore();showPending();
 })();
+/* Reader reports: the right-click menu on computers (report.js) and the address the reports go to (report-config.js). */
+for(const f of['report-config.js','report.js']){const s=document.createElement('script');s.src=f;s.async=false;document.head.appendChild(s)}

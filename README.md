@@ -2,7 +2,7 @@
 
 The Holy Bible matrix is a research database of the statements the biblical text makes about itself, about God, about humanity, about history and about reality. It covers 86 books: the 66 books of the Protestant canon, the Apocrypha, 1 Enoch and Jubilees. Each passage is read from the Hebrew, Aramaic or Greek text and records its speaker, literary form, purpose and priority statements, the cross-references the text itself makes, background notes, and the full original and English text. Books that Pass 2 has completed show their revised passages, sections and synopses at every level; every other book keeps its first reading, marked "Pass 1 (not yet revised)".
 
-This repository is the complete website. Every page, script, font and data file is in it: the site fetches no Bible, matrix or link data from anywhere, and the only outside addresses are ordinary links to other translations and reference sites.
+This repository is the complete website. Every page, script, font and data file is in it: the site fetches no Bible, matrix or link data from anywhere, and the only outside addresses are ordinary links to other translations and reference sites, and the form to which a reader's own report is sent.
 
 ## Opening and hosting
 
@@ -21,11 +21,30 @@ The site opens on the reading view.
 | `kinds.html` | Glossary of passage forms and contents |
 | `idioms.html` | Appendix of idioms |
 
+## Working rules
+
+**Every action that any agent takes is permanent, important and impactful, and is taken with due gravity. A change is made on a branch, in the files where it belongs. No agent creates an extra directory or a copy of the website to try or preview a change.** This rule governs all the rules below.
+
+Working in a clone of the repository, as the cloud analysts do, is the established workflow: the work is committed on its branch there and pushed to GitHub.
+
 ## Repository layout
 
-- The repository root holds the website: the pages, scripts, `data/` and `fonts/`.
-- `working-directory/` holds the log of all work: the analysts' notes for every book, sources, research, instructions and archive. It is visible in the repository but never appears in the website. Its [README](working-directory/README.md) states where each kind of note is written.
-- `tools/` holds the scripts that produce the data.
+The table lists every item that may exist at the top level. Anything else there is a mistake and is removed by whoever finds it. A new top-level item is added only together with its row in this table.
+
+| Item | Purpose |
+|---|---|
+| `read.html`, `index.html`, `graph.html`, `formulas.html`, `words.html`, `words2.html`, `kinds.html`, `idioms.html` | The pages of the website, described under "Opening and hosting" |
+| `site.js`, `links.js`, `graph_p2.js`, `p2ui.js`, `offline.js`, `report.js`, `report-config.js` | The scripts of the website, described under "How it is built" |
+| `data/`, `fonts/` | The data files and fonts of the website |
+| `working-directory/` | The log of all work: the analysts' notes for every book, sources, research, instructions and archive. It is visible in the repository but never appears in the website. Its [README](working-directory/README.md) states where each kind of note is written. |
+| `tools/` | The scripts that produce the data |
+| `report-setup/` | The script that turns reader reports into GitHub issues, with its [setup instructions](report-setup/README.md). It is not part of the website. |
+| `README.md` | This document |
+| `.github/` | The workflow that publishes the website and its releases |
+| `.nojekyll` | Tells GitHub Pages to publish the files exactly as they are |
+| `.git` | Git's own records; never edited by hand |
+
+All work in the repository is permanent work, committed on its branch. A preview is that branch itself, checked out in `holy-bible-matrix-site`, never a copy. By-products such as test downloads and build output never enter either laptop folder; agents keep them in the operating system's temporary directory, outside the repository. An agent never asks the project director whether to delete something that an agent created.
 
 ## Branches
 
@@ -35,17 +54,34 @@ The site opens on the reading view.
 |---|---|---|---|
 | `pass3` (one per pass) | `main` | The whole pass. Material that concerns the pass as a whole (instructions, specification, facts) is committed here directly. | `main`, when the pass is complete |
 | `pass3-john` (one per book in a pass) | `pass3` | The work on one book. The analyst writes only in that book's folder under `working-directory/source/`. | `pass3`, when the book is done |
-| `site/<change>`, such as `site/graph-phone-size` | `main` | One requested change to the website, made in its own worktree | `main`, when the change is accepted |
+| `site/<change>`, such as `site/graph-phone-size` | `main` | One requested change to the website, made in `holy-bible-matrix-site` | `main`, when the change is accepted |
 
 After a pass is merged, the next pass gets a new branch made from `main`. The names use a hyphen (`pass3-john`) because Git cannot hold both a branch `pass3` and a branch `pass3/john`.
 
-A worktree is a second folder attached to the same repository, with its own branch checked out. It allows the website to be changed without disturbing the work of the pass in the main folder. From the repository folder:
+### Two working folders
+
+The laptop holds two working folders and no others. Both belong to this one repository.
+
+| Folder | Used for | Branch checked out |
+|---|---|---|
+| `holy-bible-matrix-site` | Website features: changes to the pages and scripts, and their preview | One `site/<change>` branch at a time |
+| `holy-bible-matrix-content` | Text and content: the work of a pass and the notes in `working-directory/`; the analysts' finished work is pulled here | The pass branch, such as `pass3` |
+
+Never create another folder, worktree or copy of the website, inside these folders or beside them, for a preview, a test or any other purpose. A new change is a new branch, not a new folder.
+
+**Website features.** Each change starts in `holy-bible-matrix-site`, after the previous change has been committed:
 
 ```
-git worktree add ../holy-bible-matrix-site-graph-phone-size -b site/graph-phone-size main
+git switch -c site/<change> main
 ```
 
-After the change has been merged, `git worktree remove ../holy-bible-matrix-site-graph-phone-size` removes that second folder. The branch and its commits remain.
+To preview a change, switch `holy-bible-matrix-site` to its branch (`git switch site/<change>`) and open `read.html` in that folder. No server and no copy is needed. Reload any tab that was already open. Only one website change can be checked out at a time, so a second one waits until the first has been committed.
+
+**Text and content.** `holy-bible-matrix-content` is a Git worktree: a second folder attached to the same repository, with its own branch checked out. It is created once, from `holy-bible-matrix-site`, while no pass branch is checked out there:
+
+```
+git worktree add ../holy-bible-matrix-content pass3
+```
 
 Commit after every completed work item. A commit is backed up only once it has been pushed to GitHub.
 
@@ -61,7 +97,8 @@ Neither the deployed website nor that zip contains `working-directory/`. A new k
 ## How it is built
 
 - `site.js` holds the shared toolbar (Back, Read, Graph, Matrix and the menu), the one Back history and the one unit identity that every view keeps; `links.js` draws the cross-references beside the text; `graph_p2.js` and `p2ui.js` add the Pass 2 fields to the graph and the matrix.
-- Each data file is stored once, as `data/X.js`, which places the JSON text in `window.__D`. `offline.js` answers each page's request for `data/X.json` from that file and refuses any request to another site.
+- Each data file is stored once, as `data/X.js`, which places the JSON text in `window.__D`. `offline.js` answers each page's request for `data/X.json` from that file and refuses any request to another site, except a reader's report to the address in `report-config.js`.
+- `report.js` adds the right-click menu for reader reports on computers.
 - The fonts (Source Serif 4, Source Sans 3, Frank Ruhl Libre, GFS Didot, Noto Serif, Noto Serif Hebrew; SIL Open Font License) are in `fonts/`.
 
 The `tools/` folder holds the scripts that produce the data, not the pages. When more books finish Pass 2, the data is rebuilt into a working folder of JSON files and then packed into `data/`:
