@@ -36,18 +36,9 @@ The table lists every item that may exist at the top level. Anything else there 
 | `README.md` | This document |
 | `.github/` | The workflow that publishes the website and its releases |
 | `.nojekyll` | Tells GitHub Pages to publish the files exactly as they are |
-| `.gitignore` | Keeps `.scratch/` out of the repository |
 | `.git` | Git's own records; never edited by hand |
-| `.scratch/` | Temporary files; exists only while an agent is using it |
 
-### Temporary files
-
-All temporary files go into `.scratch/` in `holy-bible-matrix-site`, and nowhere else on the laptop. Git ignores that folder.
-
-- Nothing in `.scratch/` is worth keeping. Any agent may empty it at any time without asking.
-- Every agent deletes `.scratch/` before finishing its work.
-- An agent removes whatever it created and no longer needs. It never asks the project director whether to delete it.
-- A preview is never a copy. It is the branch itself, checked out in `holy-bible-matrix-site`.
+All work in the repository is permanent work, committed on its branch. A preview is that branch itself, checked out in `holy-bible-matrix-site`, never a copy. By-products such as test downloads and build output never enter either laptop folder; agents keep them in the operating system's temporary directory, outside the repository. An agent never asks the project director whether to delete something that an agent created.
 
 ## Branches
 
