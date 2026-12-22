@@ -42,9 +42,10 @@ Within a book's folder:
 - **Material that concerns the whole pass** (instructions, specification, facts) is committed on the pass branch itself, such as `pass3`.
 - **`main`** receives the pass branch when the pass is complete. Nothing is written on `main` directly.
 
-GitHub holds only `main`, the branches of the passes and the branches of current work:
+GitHub holds only `main`, the content branches (the passes and their books) and the `site/` branches of current work:
 
-- **A `site/` branch is deleted immediately after it is merged into `main`, and its preview is removed with it.** The publishing workflow deletes it on GitHub; the local copy is deleted with `git branch -d site/<change>`. A book's branch is likewise deleted once it is merged into its pass branch.
+- **A `site/` branch is deleted immediately after it is merged into `main`, and its preview is removed with it.** The publishing workflow deletes it on GitHub; the local copy is deleted with `git branch -d site/<change>`.
+- **Content branches are never deleted.** Every pass branch and every book branch remains on GitHub after it is merged, as the history of the work.
 - **No branch named `claude/…` may exist on GitHub.** Work that has been pushed under such a name is moved at once to a branch with its proper name, and the `claude/…` branch is deleted.
 
 The laptop holds two working folders and no others: `holy-bible-matrix-content` for text and content, which includes everything in this folder, and `holy-bible-matrix-site` for website features. Never create another folder, worktree or copy of the repository or the website there, for any purpose. See [Two working folders](../README.md#two-working-folders).
