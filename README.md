@@ -85,6 +85,22 @@ git worktree add ../holy-bible-matrix-content pass3
 
 Commit after every completed work item. A commit is backed up only once it has been pushed to GitHub.
 
+### Where the analysts work
+
+Analysts work in the cloud, each on a separate machine with its own partial copy of the repository. The copy holds only the analyst's book folder and the pass-wide material the analyst needs. Each analyst pushes to the branch of its book, so the work reaches GitHub without passing through any other copy. For example, the analyst of John starts with:
+
+```
+git clone --filter=blob:none --no-checkout --branch pass3 https://github.com/jimkirkart/bible-matrix.git
+cd bible-matrix
+git sparse-checkout init --cone
+git sparse-checkout set working-directory/source/bible/john working-directory/instructions working-directory/facts working-directory/research
+git switch -c pass3-john pass3
+```
+
+If the book's branch already exists on GitHub, the last line is `git switch pass3-john`. `git sparse-checkout add <folder>` brings in any further folder that the work requires, such as another book. After every completed work item the analyst commits and runs `git push -u origin pass3-john`.
+
+The repository folder on the project director's laptop changes only when the director pulls: `git switch pass3`, then `git pull`.
+
 ## Deployment and releases
 
 Each merge into `main` runs `.github/workflows/pages.yml`, which does two things:
