@@ -2,7 +2,7 @@
 
 The Holy Bible matrix is a research database of the statements the biblical text makes about itself, about God, about humanity, about history and about reality. It covers 86 books: the 66 books of the Protestant canon, the Apocrypha, 1 Enoch and Jubilees. Each passage is read from the Hebrew, Aramaic or Greek text and records its speaker, literary form, purpose and priority statements, the cross-references the text itself makes, background notes, and the full original and English text. Books that Pass 2 has completed show their revised passages, sections and synopses at every level; every other book keeps its first reading, marked "Pass 1 (not yet revised)".
 
-This repository is the complete website. Every page, script, font and data file is in it: the site fetches no Bible, matrix or link data from anywhere, and the only outside addresses are ordinary links to other translations and reference sites.
+This repository is the complete website. Every page, script, font and data file is in it: the site fetches no Bible, matrix or link data from anywhere, and the only outside addresses are ordinary links to other translations and reference sites, and the form to which a reader's own report is sent.
 
 ## Opening and hosting
 
@@ -26,6 +26,7 @@ The site opens on the reading view.
 - The repository root holds the website: the pages, scripts, `data/` and `fonts/`.
 - `working-directory/` holds the log of all work: the analysts' notes for every book, sources, research, instructions and archive. It is visible in the repository but never appears in the website. Its [README](working-directory/README.md) states where each kind of note is written.
 - `tools/` holds the scripts that produce the data.
+- `report-setup/` holds the script that turns reader reports into GitHub issues, with its [setup instructions](report-setup/README.md). It is not part of the website.
 
 ## Branches
 
@@ -61,7 +62,8 @@ Neither the deployed website nor that zip contains `working-directory/`. A new k
 ## How it is built
 
 - `site.js` holds the shared toolbar (Back, Read, Graph, Matrix and the menu), the one Back history and the one unit identity that every view keeps; `links.js` draws the cross-references beside the text; `graph_p2.js` and `p2ui.js` add the Pass 2 fields to the graph and the matrix.
-- Each data file is stored once, as `data/X.js`, which places the JSON text in `window.__D`. `offline.js` answers each page's request for `data/X.json` from that file and refuses any request to another site.
+- Each data file is stored once, as `data/X.js`, which places the JSON text in `window.__D`. `offline.js` answers each page's request for `data/X.json` from that file and refuses any request to another site, except a reader's report to the address in `report-config.js`.
+- `report.js` adds the right-click menu for reader reports on computers.
 - The fonts (Source Serif 4, Source Sans 3, Frank Ruhl Libre, GFS Didot, Noto Serif, Noto Serif Hebrew; SIL Open Font License) are in `fonts/`.
 
 The `tools/` folder holds the scripts that produce the data, not the pages. When more books finish Pass 2, the data is rebuilt into a working folder of JSON files and then packed into `data/`:
