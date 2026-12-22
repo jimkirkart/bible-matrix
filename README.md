@@ -65,6 +65,11 @@ All work in the repository is permanent work, committed on its branch. By-produc
 | `pass3-john` (one per book in a pass) | `pass3` | The work on one book. The analyst writes only in that book's folder under `working-directory/source/`. | `pass3`, when the book is done |
 | `site/<change>`, such as `site/graph-phone-size` | `main` | One requested change to the website, made in `holy-bible-matrix-site` | `main`, when the change is accepted |
 
+GitHub holds only `main`, the branches of the passes and the branches of current work:
+
+- **A `site/` branch is deleted immediately after it is merged into `main`, and its preview is removed with it.** The publishing workflow deletes it on GitHub; the local copy is deleted with `git branch -d site/<change>`. A book's branch is likewise deleted once it is merged into its pass branch.
+- **No branch named `claude/…` may exist on GitHub.** Work that has been pushed under such a name is moved at once to a branch with its proper name, and the `claude/…` branch is deleted.
+
 After a pass is merged, the next pass gets a new branch made from `main`. The names use a hyphen (`pass3-john`) because Git cannot hold both a branch `pass3` and a branch `pass3/john`.
 
 ### Two working folders
@@ -112,10 +117,11 @@ The laptop's `holy-bible-matrix-content` folder, which has the pass branch check
 
 ## Deployment and releases
 
-Each merge into `main` runs `.github/workflows/pages.yml`, which does two things:
+Each merge into `main` runs `.github/workflows/pages.yml`, which does three things:
 
 - It deploys the website to GitHub Pages, at https://jimkirkart.github.io/bible-matrix/.
 - It publishes a new numbered release (`v1`, `v2` and so on) with `holy-bible-matrix-site.zip`, a complete copy of the website that opens from disk without a server. Earlier releases are kept, so every version can be recovered.
+- It deletes from GitHub every `site/` and `claude/` branch that this merge brought into `main`.
 
 Neither the deployed website nor that zip contains `working-directory/`. Both are made from `site/` alone, so everything placed in `site/` is published and nothing outside it is.
 
