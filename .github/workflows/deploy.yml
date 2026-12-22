@@ -1,0 +1,75 @@
+# Publishes to GitHub Pages: main at the root, and every unmerged site/<change> branch at preview/<change>/.
+# Every run rebuilds the whole of it, so the preview of a merged or deleted branch disappears by itself.
+# It runs on every merge into main (called by pages.yml), on every push to a site/ branch, and when one is deleted.
+name: Publish to GitHub Pages
+
+on:
+  workflow_call:
+  workflow_dispatch:
+  delete:
+  push:
+    branches: ['site/**']
+
+permissions:
+  contents: read
+
+jobs:
+  # GitHub Pages accepts deployments from main only, so a push to a site/ branch asks main to publish.
+  request:
+    if: startsWith(github.ref, 'refs/heads/site/')
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - run: gh workflow run deploy.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'delete' || startsWith(github.event.ref, 'site/'))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Fetch every branch (file contents only where needed)
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            data
+            fonts
+      - name: Collect main and the previews (website files only)
+        run: |
+          collect() { # branch, folder
+            mkdir -p "$2"
+            git archive "$1" -- ':(glob)*.html' ':(glob)*.js' data fonts | tar -x -C "$2"
+          }
+          collect origin/main _site
+          git for-each-ref --format='%(refname:lstrip=3)' refs/remotes/origin/site/ | while read -r branch; do
+            change="${branch#site/}"
+            if git merge-base --is-ancestor "origin/$branch" origin/main; then echo "Merged, no preview: $branch"; continue; fi
+            if [[ ! "$change" =~ ^[A-Za-z0-9][A-Za-z0-9._-]*$ ]]; then echo "::warning::No preview for $branch: use only letters, digits, dots and hyphens after site/"; continue; fi
+            collect "origin/$branch" "_site/preview/$change"
+            if [ "$(du -sm _site | cut -f1)" -gt 900 ]; then # GitHub Pages allows 1 GB; main must always fit
+              rm -r "_site/preview/$change"; echo "::warning::No preview for $branch: the published site would pass 900 MB"; continue
+            fi
+            echo "Preview: https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/preview/$change/" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+          test ! -e _site/working-directory
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
