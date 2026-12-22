@@ -7,7 +7,7 @@ This repository is the complete website. Every page, script, font and data file 
 ## Opening and hosting
 
 - **From disk:** open `index.html` in a current browser (Chrome, Edge, Firefox or Safari). No server is needed.
-- **On GitHub Pages:** choose Settings > Pages > Source > GitHub Actions once, then push the repository. The workflow `.github/workflows/pages.yml` publishes only the website (the pages, scripts, `data/` and `fonts/`). The project's working material in `dev/` stays in the repository and is never published.
+- **On GitHub Pages:** choose Settings > Pages > Source > GitHub Actions once. Every merge into `main` then deploys the website (see "Working on branches").
 
 The site opens on the reading view.
 
@@ -20,6 +20,29 @@ The site opens on the reading view.
 | `words.html`, `words2.html` | Glossaries of original-language terms |
 | `kinds.html` | Glossary of passage forms and contents |
 | `idioms.html` | Appendix of idioms |
+
+## Repository layout
+
+- The repository root holds the website: the pages, scripts, `data/` and `fonts/`.
+- `working-directory/` holds the log of all work: the analysts' notes for every book, sources, research, instructions and archive. It is visible in the repository but never appears in the website. Its [README](working-directory/README.md) states where each kind of note is written.
+- `tools/` holds the scripts that produce the data.
+
+## Working on branches
+
+`main` always holds the current published version. All new work, whether on the website or in `working-directory/`, is done on a branch:
+
+1. Start from an up-to-date `main` and create a branch named for the work: `git switch main`, `git pull`, then `git switch -c work/<short-description>`, for example `work/pass-3-matthew`.
+2. Commit after every completed work item, and push the branch: `git push -u origin work/<short-description>`. A commit is backed up only once it has been pushed.
+3. When the work is complete, open a pull request on GitHub and merge it into `main`.
+
+A folder has one branch checked out at a time. Commit all work before switching branches, and do not switch while another contributor is working in the same folder.
+
+Each merge into `main` runs `.github/workflows/pages.yml`, which does two things:
+
+- It deploys the website to GitHub Pages.
+- It publishes a new numbered release (`v1`, `v2` and so on) with `holy-bible-matrix-site.zip`, a complete copy of the website that opens from disk without a server. Earlier releases are kept, so every version can be recovered.
+
+Neither the deployed website nor that zip contains `working-directory/`. A new kind of website file or folder must be added to the workflow's "Collect the files to publish" step.
 
 ## How it is built
 

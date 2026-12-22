@@ -1,28 +1,19 @@
-# Publishes the website to GitHub Pages.
-# Only the pages, scripts, data/ and fonts/ are published. dev/ is never checked out, built or deployed.
+# Runs on every merge into main. It publishes the website to GitHub Pages and
+# releases the same files as a zip. Only the pages, scripts, data/ and fonts/
+# are used. working-directory/ is never checked out, built, deployed or zipped.
 name: Publish website
 
 on:
   push:
     branches: [main]
-    paths-ignore:
-      - 'dev/**'
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - name: Check out the website files (top-level files, data/ and fonts/ only)
@@ -33,13 +24,56 @@ jobs:
             fonts
       - name: Collect the files to publish
         run: |
-          mkdir _site
-          cp -r ./*.html ./*.js data fonts _site/
-          test ! -e _site/dev
-      - uses: actions/configure-pages@v6
+          mkdir holy-bible-matrix-site
+          cp -r ./*.html ./*.js data fonts holy-bible-matrix-site/
+          test ! -e holy-bible-matrix-site/working-directory
+          zip -qr holy-bible-matrix-site.zip holy-bible-matrix-site
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: _site
+          path: holy-bible-matrix-site
+      - uses: actions/upload-artifact@v7
+        with:
+          name: website-zip
+          path: holy-bible-matrix-site.zip
+          retention-days: 1
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: website-zip
+      - name: Publish the zip as a new release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: v${{ github.run_number }}
+        run: |
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            gh release upload "$TAG" holy-bible-matrix-site.zip --clobber
+          else
+            gh release create "$TAG" holy-bible-matrix-site.zip \
+              --target "$GITHUB_SHA" \
+              --title "The Holy Bible matrix, version ${GITHUB_RUN_NUMBER} ($(date -u +%Y-%m-%d))" \
+              --generate-notes
+          fi

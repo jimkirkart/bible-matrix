@@ -1,4 +1,4 @@
-# Manifest of dev/
+# Manifest of working-directory/
 
 This folder holds the process material of the project: everything that the website at the repository root does not show. It was assembled on 22 December 2026 from the project's cloud folder (`/mnt/project-files/`) and from the project's documents on claude.ai. Every copied file is byte-identical to its original, and the SHA-256 checksum below allows this to be verified. Instructions and scripts written before this date cite the original paths; the tables below give the new location of each.
 
@@ -19,12 +19,11 @@ This folder holds the process material of the project: everything that the websi
 - `archive/earlier-website/holy-bible-matrix.bundle` is a Git bundle that contains the earlier website repository with all its commits. `git clone holy-bible-matrix.bundle` restores it. The two earlier zip files are identical to each other and to the tag `backup-2026-12-19` in the bundle, so they are not stored separately.
 - `.gitattributes` prevents Git from altering line endings, so that the checksums remain valid on Windows.
 - The current website folder and its zip were not copied, because this repository is that website.
-- "Heiser's Deuteronomy 32 worldview: a historical assessment" (https://claude.ai/artifact/4GxPuY3dQzBAhKUmR8qsDt) could not be opened and is not included.
 - The Markdown exports of claude.ai documents omit comments and version history. One embedded graphic in the literary map is replaced by a text placeholder.
 
 ## Documents exported from claude.ai, and the earlier website
 
-| Original | New path in `dev/` | SHA-256 |
+| Original | New path in `working-directory/` | SHA-256 |
 |---|---|---|
 | https://claude.ai/artifact/StWpRToswa3NrwRTYGF2kJ | `instructions/pass3/pass-3-instructions.md` | `fe8e95294e2b1ff520f478fbc8e257765759bf033c55c97db48d62b5dfaedbf4` |
 | https://claude.ai/artifact/StWpRToswa3NrwRTYGF2kJ | `instructions/pass3/specification-of-meaning-phase-1.md` | `21f3288129bbc1dd1c78a8f645fc9e28eedd55308e8eaaf24c6873771c1e26f2` |
@@ -51,7 +50,7 @@ This folder holds the process material of the project: everything that the websi
 
 Original paths are relative to `/mnt/project-files/`.
 
-| Original path | New path in `dev/` | SHA-256 |
+| Original path | New path in `working-directory/` | SHA-256 |
 |---|---|---|
 | `audit/ALL-majors-to-date.md` | `archive/pass1-audit/ALL-majors-to-date.md` | `036bb4ce776aa088b7e232833cea7fb4e6902fc87ddf30b0a9928cac586d7de4` |
 | `audit/AUDIT-BRIEF.md` | `archive/pass1-audit/AUDIT-BRIEF.md` | `a4360d76b0b6d3704136b3768e13940eb1bd5db2f75a2ae91276570f35e0c632` |
