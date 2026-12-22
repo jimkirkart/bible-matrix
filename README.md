@@ -7,7 +7,7 @@ This repository is the complete website. Every page, script, font and data file 
 ## Opening and hosting
 
 - **From disk:** open `index.html` in a current browser (Chrome, Edge, Firefox or Safari). No server is needed.
-- **On GitHub Pages:** push the repository, then choose Settings > Pages > Deploy from a branch, branch `main`, folder `/ (root)`. The empty `.nojekyll` file makes GitHub serve the files as they are.
+- **On GitHub Pages:** choose Settings > Pages > Source > GitHub Actions once, then push the repository. The workflow `.github/workflows/pages.yml` publishes only the website (the pages, scripts, `data/` and `fonts/`). The project's working material in `dev/` stays in the repository and is never published.
 
 The site opens on the reading view.
 

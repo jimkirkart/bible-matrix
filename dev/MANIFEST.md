@@ -17,7 +17,6 @@ This folder holds the process material of the project: everything that the websi
 ## Notes
 
 - `archive/earlier-website/holy-bible-matrix.bundle` is a Git bundle that contains the earlier website repository with all its commits. `git clone holy-bible-matrix.bundle` restores it. The two earlier zip files are identical to each other and to the tag `backup-2026-12-19` in the bundle, so they are not stored separately.
-- `archive/uploads/` (61 images and other files uploaded in conversation) is present on disk but excluded from Git by `dev/.gitignore`, because the files include phone screenshots.
 - `.gitattributes` prevents Git from altering line endings, so that the checksums remain valid on Windows.
 - The current website folder and its zip were not copied, because this repository is that website.
 - "Heiser's Deuteronomy 32 worldview: a historical assessment" (https://claude.ai/artifact/4GxPuY3dQzBAhKUmR8qsDt) could not be opened and is not included.
@@ -48,7 +47,7 @@ This folder holds the process material of the project: everything that the websi
 | https://claude.ai/artifact/9zPSgjJBC4yfdUBqe3aPth | `archive/reading-mock-up/canvas.json` | `6c4068c0b20d4e8b5b29d5790943585344bd78c1f46ad8dbea85440e4cf4e9a8` |
 | holy-bible-matrix/ (1,438 files, with its full Git history), holy-bible-matrix.zip, holy-bible-matrix-backup-2026-12-19.zip | `archive/earlier-website/holy-bible-matrix.bundle` | `2746f966a431ba6013fdcdc875bb8e2934567d00706a0e9a1aefa17c34a88c1b` |
 
-## Files copied from the cloud folder (4,545)
+## Files copied from the cloud folder (4,484)
 
 Original paths are relative to `/mnt/project-files/`.
 
@@ -4538,64 +4537,3 @@ Original paths are relative to `/mnt/project-files/`.
 | `status/tools/build_items.py` | `archive/progress-board/tools/build_items.py` | `988fc586d6e95de39c08ea6029c72eebc4b75006482a08bd8e47dd63a6cc80c8` |
 | `status/tools/matrix_items.py` | `archive/progress-board/tools/matrix_items.py` | `dc3fa2c6317e4b974ac3b2363ca584ebe218b5456f9f98cfa12d7240d8c6d99d` |
 | `status/tools/report_done.py.disabled` | `archive/progress-board/tools/report_done.py.disabled` | `5b12064a568f2779a1719585b56b92ef7d31ab7509a3810d24b7387d8050c258` |
-| `uploads/hearth/01b35de5-318c-4767-b306-04f054fe4773` | `archive/uploads/01b35de5-318c-4767-b306-04f054fe4773` | `2df5aab170fe18bf76bd733443d7e7fa7c0c25b808fe9044ed0293e5c0b952a7` |
-| `uploads/hearth/09051b4d-c16c-4c53-a5b5-f3aa4c0d58f6` | `archive/uploads/09051b4d-c16c-4c53-a5b5-f3aa4c0d58f6` | `8022ff5a01eff2ec18915b71c23aa824b9bb68fd5cc751edd995c5f09c09dbca` |
-| `uploads/hearth/0a21fae0-6040-4774-a347-17945220060f` | `archive/uploads/0a21fae0-6040-4774-a347-17945220060f` | `e6741abb03ace05621c4104d1069c875cfdfa932736eb6c5b6ed2f28afde72c6` |
-| `uploads/hearth/0dc09082-1d4a-41cf-96cd-5f1f1634dd45` | `archive/uploads/0dc09082-1d4a-41cf-96cd-5f1f1634dd45` | `e34c14308b3d790835499335db334eb6f54dac1cd992f1b7bd4fdb6d615eb860` |
-| `uploads/hearth/1249f4b7-f313-40a0-ab03-688a5b72f3a8` | `archive/uploads/1249f4b7-f313-40a0-ab03-688a5b72f3a8` | `15829ae138273018bbe242ef61f5cd4ee6a45c4243797aa04150ef1685af394b` |
-| `uploads/hearth/144d2bd3-9217-4e0f-a10d-6c090b86d835` | `archive/uploads/144d2bd3-9217-4e0f-a10d-6c090b86d835` | `43f6df38e07cdca430badae64fec8853deb27ab1402f65b754505e7d647cb79e` |
-| `uploads/hearth/16a56806-d419-47ae-87f4-bf4d8ce6c476` | `archive/uploads/16a56806-d419-47ae-87f4-bf4d8ce6c476` | `fe3da229f38fecdea201b977c85bac7fc562a20f1fbbb7f7e73f3472744246be` |
-| `uploads/hearth/19e45364-c8d1-43ee-9581-0c5fec1c3bfe` | `archive/uploads/19e45364-c8d1-43ee-9581-0c5fec1c3bfe` | `df21ca5f6cc7617e39794163e8b6abde239addaf7e36a3d6641f213d934ecba2` |
-| `uploads/hearth/21b2569a-ff76-4583-9cfd-effee822cbcc` | `archive/uploads/21b2569a-ff76-4583-9cfd-effee822cbcc` | `52f4d7ae34fc32308ae861a8a3746d15be166e5d37e865be25a3604b5925672c` |
-| `uploads/hearth/220639c1-459a-4359-87b4-fdfc629f0009` | `archive/uploads/220639c1-459a-4359-87b4-fdfc629f0009` | `85e9f35a1e560e09eb15d2b3fcb41e76c1a9918487642e6e4b0aab77b77ae0e5` |
-| `uploads/hearth/23284e3e-d73c-44a3-8221-78bd5213a5c4` | `archive/uploads/23284e3e-d73c-44a3-8221-78bd5213a5c4` | `29921fd2910b869c0ff5b663c8c7b32d8e69d316caa0eceea21795a0c620cbd4` |
-| `uploads/hearth/27e09b2a-700f-4707-9f75-c3a71f4d3e2f` | `archive/uploads/27e09b2a-700f-4707-9f75-c3a71f4d3e2f` | `dd8a82344fd0296fca4b4c8a2cc15920b133048f1ef7d82e31c79a671814b52b` |
-| `uploads/hearth/29e4efe9-3895-4523-972f-58971296cce5` | `archive/uploads/29e4efe9-3895-4523-972f-58971296cce5` | `8216a9e932a019eced638e02afa567ad3a0d717df5f8d0934599d5f67b687034` |
-| `uploads/hearth/2e927b16-8092-4b86-98ba-fd91bd76ee9b` | `archive/uploads/2e927b16-8092-4b86-98ba-fd91bd76ee9b` | `0cb9c45bc1f73c829f2e5a3f655db5e05dcef404bc57aa8a3fc288ce5da6d391` |
-| `uploads/hearth/2f80c369-b03d-4fa1-b415-2d24ad861194` | `archive/uploads/2f80c369-b03d-4fa1-b415-2d24ad861194` | `82feeedd09dacc88e25f490d85ccd7ef125c4cebeff9121c577e357ea74e2ff6` |
-| `uploads/hearth/35b7d08a-d9c4-435d-8e7e-b95231c411af` | `archive/uploads/35b7d08a-d9c4-435d-8e7e-b95231c411af` | `0691162bb72d63edc0a4929165931d024b4d31c9604efb039d3004848ba298ad` |
-| `uploads/hearth/37f54596-0250-4153-8e98-1d2473c8b63f` | `archive/uploads/37f54596-0250-4153-8e98-1d2473c8b63f` | `5849cd0daf266706af25c022920f294d10de48e98408c1c62876c4b5acfb970a` |
-| `uploads/hearth/39a079b3-98a5-4bf9-91ed-cb80b01c995a` | `archive/uploads/39a079b3-98a5-4bf9-91ed-cb80b01c995a` | `f94275caed62d8262985537f5250c170e751d7db0b62346370afc8f553591590` |
-| `uploads/hearth/3c7c26c1-ad7a-41c0-8b9e-2bcad2513b01` | `archive/uploads/3c7c26c1-ad7a-41c0-8b9e-2bcad2513b01` | `fe6e11552e5f42d9243c5550a4a1ea273f1a944f2e0ae4d0063083242af0a32d` |
-| `uploads/hearth/46f94442-4c58-48f1-a033-68c741bde914` | `archive/uploads/46f94442-4c58-48f1-a033-68c741bde914` | `ad05275a11deffa0bf6e4819d42f72dfff5cbf416436bb380b7e9cf21624307f` |
-| `uploads/hearth/4a39b1f7-7c73-488c-a8f4-fd2cde9c3b71` | `archive/uploads/4a39b1f7-7c73-488c-a8f4-fd2cde9c3b71` | `9ae9f35ccd4b4bb92df48fad7a49dda7edefbbbba9e7714d621715783b44af94` |
-| `uploads/hearth/5391a9bd-2213-42bb-aef5-902b139ebb2e` | `archive/uploads/5391a9bd-2213-42bb-aef5-902b139ebb2e` | `4d7094b337e25e2f646a13ecec35a4149e58f0bc497a7a4dedab72f72320a488` |
-| `uploads/hearth/62437d50-71b1-48aa-92c9-9c5b12a3ef7d` | `archive/uploads/62437d50-71b1-48aa-92c9-9c5b12a3ef7d` | `6d45974bdd36c4fa76b5caa7614399597bfbdf2dd690255fdfe1082c64f33b89` |
-| `uploads/hearth/6905bb4b-e85c-4567-918e-74c25b5dedf9` | `archive/uploads/6905bb4b-e85c-4567-918e-74c25b5dedf9` | `3b4df18243e85685a5e29884dd739873ae309ff3b2c28e286290fe440db543b0` |
-| `uploads/hearth/6c1c78bc-d8e2-4958-aae1-7d96a107a25f` | `archive/uploads/6c1c78bc-d8e2-4958-aae1-7d96a107a25f` | `7bd884585760929d15bc0196ff13e422b6a4f54a521de5e2719a13e32a66e632` |
-| `uploads/hearth/7deaa7fc-30fb-47f7-b856-72c23f08d89d` | `archive/uploads/7deaa7fc-30fb-47f7-b856-72c23f08d89d` | `9340a92e7ede14a012ab7d47938be2251980c679c8c69d301ad9979db9df8379` |
-| `uploads/hearth/83ba8859-54ff-41ae-b8b0-f46ba0c6a421` | `archive/uploads/83ba8859-54ff-41ae-b8b0-f46ba0c6a421` | `0b14b896aa622396132b8d9859175346ce0dc535e1d7fd5b4510438a6522e8d4` |
-| `uploads/hearth/86c0c747-60e8-4bc8-80e2-38e65c851d69` | `archive/uploads/86c0c747-60e8-4bc8-80e2-38e65c851d69` | `e753db366234bee19fb3ca1fb09ebed5f2b18d12bbb20cc4d37129361e3a6be7` |
-| `uploads/hearth/8881a267-e85f-4292-acc3-f4e191938b78` | `archive/uploads/8881a267-e85f-4292-acc3-f4e191938b78` | `a2ff23d1497ac57a41892dbe9b18520e6a59863d7ddacef70589408d52b62815` |
-| `uploads/hearth/8f6e7f61-56b4-4575-ab67-7b504b75de22` | `archive/uploads/8f6e7f61-56b4-4575-ab67-7b504b75de22` | `2207409bc52d7fe5da73dee0f0da961d980610bd498cabed1a013fec28627978` |
-| `uploads/hearth/8ff35f97-ce68-44ad-86b3-a1c41f6227d9` | `archive/uploads/8ff35f97-ce68-44ad-86b3-a1c41f6227d9` | `26af557a5afad44bf98e5dfac8193561e4d438b9f44b08ca7d5eb81524e676a5` |
-| `uploads/hearth/91f1e704-55b6-4c0e-b842-bac67448cbfc` | `archive/uploads/91f1e704-55b6-4c0e-b842-bac67448cbfc` | `b85e98cebe9b0260a273e3fcfeeabfcf78bf9265c369132d2fc2d7510062e8d7` |
-| `uploads/hearth/94571e68-16b8-4483-bd58-66be30b45dac` | `archive/uploads/94571e68-16b8-4483-bd58-66be30b45dac` | `ab358ba8bc53f56364497db3b9a8cb1044d14c54ff00001b15044dc12ec05b39` |
-| `uploads/hearth/97aa67ba-6010-4eb2-81a9-8d9aa26e58a6` | `archive/uploads/97aa67ba-6010-4eb2-81a9-8d9aa26e58a6` | `9ecdf6b3652cfc58f3959246db76a7d580b18bab4b17189b856082c01f411225` |
-| `uploads/hearth/9842dc87-fcf3-4196-8ebd-7cb3abcb8c9c` | `archive/uploads/9842dc87-fcf3-4196-8ebd-7cb3abcb8c9c` | `d690f2666344dce035d0cbd0eddd158eeb8d56c3104a749b6f864f14604b7f97` |
-| `uploads/hearth/98b0f5bf-504a-4fb9-b4b3-35eaa2eb3180` | `archive/uploads/98b0f5bf-504a-4fb9-b4b3-35eaa2eb3180` | `dec4bd0dd7cd822c1e006947e2de4ee8a2ad831867ed1a3dc0c784a964870fe1` |
-| `uploads/hearth/98b5d6a2-9d24-4ee8-898d-4da051ce2012` | `archive/uploads/98b5d6a2-9d24-4ee8-898d-4da051ce2012` | `ca6f07fdb9ede566c6c038192b8d4e5fc519afc612ef7a6bc01601d4c9ff9aec` |
-| `uploads/hearth/9c076f65-f010-499e-be57-5fbaa89a26a5` | `archive/uploads/9c076f65-f010-499e-be57-5fbaa89a26a5` | `c92aab08db6c93dacf00b024dc95d84b32f8eec52a1669be28c65500e69a5514` |
-| `uploads/hearth/9d2b8b30-8805-4d03-bbc5-a73b51435b9f` | `archive/uploads/9d2b8b30-8805-4d03-bbc5-a73b51435b9f` | `7c716359db6ad2df2b2f8d304b2a3552e0f5a924fb8c9a2e77a78d848b945ec2` |
-| `uploads/hearth/9e24d111-ef60-43f8-bba1-6804664a9098` | `archive/uploads/9e24d111-ef60-43f8-bba1-6804664a9098` | `0de36b5d05b2e4f07d00babb9fc6f6033db4924b64facd7b87d67f0c19d93a9b` |
-| `uploads/hearth/a4ff7d3b-cc3e-49e8-b4a1-05fcb91323b5` | `archive/uploads/a4ff7d3b-cc3e-49e8-b4a1-05fcb91323b5` | `8b2b22121d9afc56ec0af3be236c4ac20d5c4ec6b35165e2950a2a2452ef4b4c` |
-| `uploads/hearth/af68dc36-b606-4ed6-8244-01a160818c1f` | `archive/uploads/af68dc36-b606-4ed6-8244-01a160818c1f` | `5b2dbe16bcdf5cc34b227a9863030eb9e8d8a67101e1878b767f8dbfd5d3b02e` |
-| `uploads/hearth/b0b8699c-50d1-490b-b8bf-d4abfc95ca8a` | `archive/uploads/b0b8699c-50d1-490b-b8bf-d4abfc95ca8a` | `9943ba9627e535d6c5c74053c12615a7bccc7123d44ce3fb5331962d02f92d1f` |
-| `uploads/hearth/b7faf4ad-8470-474d-9522-131a8bdef47d` | `archive/uploads/b7faf4ad-8470-474d-9522-131a8bdef47d` | `ca2092e188c27bb45c94519b1e746a853ff5f8c1f22b546aa48c6454f688ea92` |
-| `uploads/hearth/bbdafb1d-c00c-46fd-8021-b2f804c46b04` | `archive/uploads/bbdafb1d-c00c-46fd-8021-b2f804c46b04` | `b810170a6d2f79901b18201013772d34a2d8c508a27e1bcdb27e244516334e49` |
-| `uploads/hearth/bbf4cf5f-d4b1-4d51-b235-de404f31aeeb` | `archive/uploads/bbf4cf5f-d4b1-4d51-b235-de404f31aeeb` | `7cebd0f2726cf94bd7afba3b9d811bd185793b8b0a4d59bfe3c6db9a22a1d4b1` |
-| `uploads/hearth/c06fc5ab-b257-439c-a96e-803e61461c72` | `archive/uploads/c06fc5ab-b257-439c-a96e-803e61461c72` | `5780a1b356afac9438e017cf680a299ead4e0c4a017e5f499ffc00cd2a6f8e2d` |
-| `uploads/hearth/c08c7dc6-3269-40fa-b550-6070197514d2` | `archive/uploads/c08c7dc6-3269-40fa-b550-6070197514d2` | `a44b958f10a2ccbc46f3c1572dee0d8eff8615d28d5952201e5d807c4e945ada` |
-| `uploads/hearth/c259f7e4-080e-41ba-a521-51531df410bd` | `archive/uploads/c259f7e4-080e-41ba-a521-51531df410bd` | `7e05388cdfebaee64398dbe3c885df03640f37a40c1817c64bfa917f57a6a619` |
-| `uploads/hearth/d29a4c54-6b42-4b51-8802-640d24555f97` | `archive/uploads/d29a4c54-6b42-4b51-8802-640d24555f97` | `54b58603659834a3f8f5fc28015ef22141b9686a72d38c87fde48e53d1c3296a` |
-| `uploads/hearth/d5ff8110-e7a9-49ef-968f-3e8382c91f56` | `archive/uploads/d5ff8110-e7a9-49ef-968f-3e8382c91f56` | `45fba6d005275651ddda98b1049da0172f7320e7d89d707ab729da46606eac30` |
-| `uploads/hearth/d870427f-7869-4a92-addd-1244fd52790e` | `archive/uploads/d870427f-7869-4a92-addd-1244fd52790e` | `65bf250aa75654e31d1a6d3f765aabcbec8b4ab7c638f6d0f2b96991755ec921` |
-| `uploads/hearth/da418387-5b6e-482b-b4c9-3e61abb795ad` | `archive/uploads/da418387-5b6e-482b-b4c9-3e61abb795ad` | `91cbda75555d97c38892250eb1c8bc11be1e007770838025537b06e46446675d` |
-| `uploads/hearth/e16b5152-24cf-4b34-be0d-e052ca422aac` | `archive/uploads/e16b5152-24cf-4b34-be0d-e052ca422aac` | `e7fcd6a94b0f0dfa4d86f1c84991d0cb4a502d0de67bd5debb8f25a90e1a00c7` |
-| `uploads/hearth/e1cb4463-0295-41ce-a571-cb2344674f46` | `archive/uploads/e1cb4463-0295-41ce-a571-cb2344674f46` | `3599992996ec4fec66ee74ec0f1a6e1459556fcfc6fbac22c4f2df9d8ce21dad` |
-| `uploads/hearth/e4511f93-b342-4c68-97f8-0949b480008e` | `archive/uploads/e4511f93-b342-4c68-97f8-0949b480008e` | `4d5ecfa20abe715af55e0efe9e66b488e624dd9fb86fea852b40f42519dd243b` |
-| `uploads/hearth/e6599b01-6b79-48ae-9af2-17cafd36a034` | `archive/uploads/e6599b01-6b79-48ae-9af2-17cafd36a034` | `7bf24bd3a557998c8c9514b517d031704aa5152296068172a57978ed574a4b77` |
-| `uploads/hearth/eb6bd933-4249-433c-aa46-e627faef12e6` | `archive/uploads/eb6bd933-4249-433c-aa46-e627faef12e6` | `fa00d284d22d0cebb1dbbeab21939738fe1693952ac5e05345363f60231767bc` |
-| `uploads/hearth/ed98522a-bf60-472c-929f-58debabd2b04` | `archive/uploads/ed98522a-bf60-472c-929f-58debabd2b04` | `34b570101269eaba0d42546d2dfa7f7cac150cef789d28cb4e32cc23c23493fd` |
-| `uploads/hearth/efe9e62b-0060-4309-b1b2-0d876475e42c` | `archive/uploads/efe9e62b-0060-4309-b1b2-0d876475e42c` | `eaa01113d8c771a0b1178089ce2e15b867510f61f9f06cab032563e596431ec3` |
-| `uploads/hearth/f8ed8203-376f-4a81-9748-f4897f78a437` | `archive/uploads/f8ed8203-376f-4a81-9748-f4897f78a437` | `8c3702ad93bfa9567ae544d6b62b9bb81a0e632c45b32b5fd8d4d56a984cf3ae` |

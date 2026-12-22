@@ -1,0 +1,45 @@
+# Publishes the website to GitHub Pages.
+# Only the pages, scripts, data/ and fonts/ are published. dev/ is never checked out, built or deployed.
+name: Publish website
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'dev/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the website files (top-level files, data/ and fonts/ only)
+        uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            data
+            fonts
+      - name: Collect the files to publish
+        run: |
+          mkdir _site
+          cp -r ./*.html ./*.js data fonts _site/
+          test ! -e _site/dev
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
