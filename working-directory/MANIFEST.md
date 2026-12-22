@@ -11,8 +11,8 @@ This folder holds the process material of the project: everything that the websi
 | `sources/` | The library of saved web sources, with `INDEX.md` by address, and `texts/`, the digital editions of the biblical text used by the project |
 | `research/` | Pass 3 phase 1 reports, the literary map, the register of source witnesses, the evaluation of translations, and the authorship and audience document |
 | `facts/` | The reference of facts (order of writing) |
-| `instructions/` | The Pass 2 and Pass 3 instructions and briefs |
-| `archive/` | Retired material, unchanged: Pass 1, the Pass 1 audit, the Pass 2 base and preparation files, snapshots, backups, the progress board, and the earlier website |
+| `instructions/` | The Pass 3 instructions and briefs |
+| `archive/` | Retired material, unchanged, indexed in [archive/README.md](archive/README.md): Pass 1, the Pass 1 audit, the Pass 2 instructions, base and preparation files, snapshots, backups, the progress board, and the earlier website |
 
 ## Notes
 
@@ -27,8 +27,8 @@ This folder holds the process material of the project: everything that the websi
 |---|---|---|
 | https://claude.ai/artifact/StWpRToswa3NrwRTYGF2kJ | `instructions/pass3/pass-3-instructions.md` | `fe8e95294e2b1ff520f478fbc8e257765759bf033c55c97db48d62b5dfaedbf4` |
 | https://claude.ai/artifact/StWpRToswa3NrwRTYGF2kJ | `instructions/pass3/specification-of-meaning-phase-1.md` | `21f3288129bbc1dd1c78a8f645fc9e28eedd55308e8eaaf24c6873771c1e26f2` |
-| https://claude.ai/artifact/V4m5xGhhxS5d9sh8JgowT7 | `instructions/pass2/pass-2-instructions.md` | `f0d66dc051816bbf90957d43eba7996758836d10b318e8ae89da3ff3250cfe33` |
-| https://claude.ai/artifact/V4m5xGhhxS5d9sh8JgowT7 | `instructions/pass2/pass-2-analyst-brief-draft-tab.md` | `0818526cb12a60cbe76964c920e0d09eeda6acf8a94b273e91561fa1cd7321e5` |
+| https://claude.ai/artifact/V4m5xGhhxS5d9sh8JgowT7 | `archive/pass2/instructions/pass-2-instructions.md` | `f0d66dc051816bbf90957d43eba7996758836d10b318e8ae89da3ff3250cfe33` |
+| https://claude.ai/artifact/V4m5xGhhxS5d9sh8JgowT7 | `archive/pass2/instructions/pass-2-analyst-brief-draft-tab.md` | `0818526cb12a60cbe76964c920e0d09eeda6acf8a94b273e91561fa1cd7321e5` |
 | https://claude.ai/artifact/8zrZdS7fo8EtBihAhe7eX4 | `archive/pass2/review-of-analyst-instructions.md` | `52fecb2262727d59c3582c69d3c1a0e48c9fd44813215ee7917fa6eea6fdf3cb` |
 | https://claude.ai/artifact/NYpMshbRnzSRAjg7Mwbn34 | `archive/pass2/strategy-second-recursive-pass-superseded.md` | `01361cbf94f3be58f1f5db6e12d6db00cd17c771d750d7906c664406d5cc91aa` |
 | https://claude.ai/artifact/1WDaYb7L33KVxbTk2UwbHd | `research/authorship-and-audience/1-overview-and-torah.md` | `bc4cf3f0d2febde6040ee2900149240c31f4a5d7601ead3cf781937fb02a9e04` |
@@ -38,12 +38,15 @@ This folder holds the process material of the project: everything that the websi
 | https://claude.ai/artifact/1WDaYb7L33KVxbTk2UwbHd | `research/authorship-and-audience/5-writings.md` | `f6066fd5e375bbd2f324ddfb2f075b5dbeff9b564d17d389d4e680ccc0b6482a` |
 | https://claude.ai/artifact/1WDaYb7L33KVxbTk2UwbHd | `research/authorship-and-audience/6-new-testament.md` | `ef7107f7858b276474d7dfa406ba6862217a1924067dbc6c3d2a139b1afc4b8e` |
 | https://claude.ai/artifact/1WDaYb7L33KVxbTk2UwbHd | `research/authorship-and-audience/7-deuterocanon-orthodox-ethiopian.md` | `c0eef306f8503849ffffb4ff1d98830aca734a0b0d00cae4435e9a185e6dfc92` |
-| https://claude.ai/artifact/RiFiwe7JEekvssGAw42kHz | `source/bible/genesis/dossier/genesis-book-dossier-pilot.md` | `2e9ede803d4513af8510c7c8599242ce2674ada1d3d5ff0ec37d94e593bedae4` |
+| https://claude.ai/artifact/RiFiwe7JEekvssGAw42kHz | `archive/genesis-dossier/genesis-book-dossier-pilot.md` | `2e9ede803d4513af8510c7c8599242ce2674ada1d3d5ff0ec37d94e593bedae4` |
 | https://claude.ai/artifact/4B577ZTNVmnYqveive77Rh | `research/evaluation-of-english-translations.md` | `43e082ef4e74a5cef272a6118d91256ce9a62a1d45c602a855709449b39bad62` |
 | https://claude.ai/artifact/XCci9tXDFjUfzNtEYnahXg | `research/register-of-source-witnesses.md` | `f96623e77e3ee0b15cb95097b6606eab6c1b9d52e0b3497ccbcb76d3ebf986b3` |
 | https://claude.ai/artifact/ShWwNKCLpiN1z93Z96JaQU | `research/literary-map.md` | `9899abf443ddb05d46d288cd85f6f1ab6e435bf0eca498eb5992edb3e8609447` |
 | https://claude.ai/artifact/9zPSgjJBC4yfdUBqe3aPth | `archive/reading-mock-up/Main.dc.html` | `d22bbef3d4013dcbe1d57d7bfe08dc2b469f0b78837b0fe6fbc1e571e946a420` |
 | https://claude.ai/artifact/9zPSgjJBC4yfdUBqe3aPth | `archive/reading-mock-up/canvas.json` | `6c4068c0b20d4e8b5b29d5790943585344bd78c1f46ad8dbea85440e4cf4e9a8` |
+| https://claude.ai/artifact/H6FjsWd7Mva69CRYgEsZRD | `archive/holy-bible-matrix-pass2/holy-bible-matrix-pass2-2026-12-22.zip` | `18ac10f10909241d106d0898da61c3c7fdd96e04fe80e8f82c61c130065fc9dd` |
+| https://claude.ai/artifact/T1T8kkk1jW2sSbkBXi2Sfz | `archive/progress-board/as-published/items/authorship-links.json` | `f4d4476bfa9f439144edb945b429178fb4d838aa4f68cb3940fc903596ad87b7` |
+| https://claude.ai/artifact/T1T8kkk1jW2sSbkBXi2Sfz | `archive/progress-board/as-published/items/variants.json` | `fadff35b4144cd94191d407294f3a2ec8a5a1e7d5bd27984f7dc77044d8af5f0` |
 | https://claude.ai/artifact/9zPSgjJBC4yfdUBqe3aPth (data asset `4c7f1d334acbb976cb9a8a11feffdf67`) | `archive/reading-mock-up/matt-5-7-data.json` | `5defb720c5c76646bf5cf97684a1ebe3e5572d49ab9cc949828e69397c6e7d4c` |
 | holy-bible-matrix/ (1,438 files, with its full Git history), holy-bible-matrix.zip, holy-bible-matrix-backup-2026-12-19.zip | `archive/earlier-website/holy-bible-matrix.bundle` | `2746f966a431ba6013fdcdc875bb8e2934567d00706a0e9a1aefa17c34a88c1b` |
 
@@ -2284,7 +2287,7 @@ Original paths are relative to `/mnt/project-files/`.
 | `matrix/link-direction/out/b20.ops.json` | `archive/pass1/link-direction/out/b20.ops.json` | `dd967e29184f51b3e8c2aee575ee9f827775ca6b808792618f1457222fd6a516` |
 | `matrix/link-direction/review.ops.json` | `archive/pass1/link-direction/review.ops.json` | `9ac145e5185f10c6f558d8a1b60f10fe7926b3d59c69e2992474f12704a98398` |
 | `matrix/link-direction/units.json` | `archive/pass1/link-direction/units.json` | `3a8ecc3839c81e4d96d10c1dca145ff5e7914a8bd9417c7969fa4f8690a6fa38` |
-| `matrix/pass2/BRIEF-analyst-draft.md` | `instructions/pass2/BRIEF-analyst-draft.md` | `3af97c01c57a86091cc0448b709263917ead37bca079936338396eb17abf4390` |
+| `matrix/pass2/BRIEF-analyst-draft.md` | `archive/pass2/instructions/BRIEF-analyst-draft.md` | `3af97c01c57a86091cc0448b709263917ead37bca079936338396eb17abf4390` |
 | `matrix/pass2/base/CHANGES-after-snapshot.jsonl` | `archive/pass2/base/CHANGES-after-snapshot.jsonl` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
 | `matrix/pass2/base/SNAPSHOT.json` | `archive/pass2/base/SNAPSHOT.json` | `557b72df28265c442f2c85298d471aa725f4f4b23592c0436f71d5a4d27b437a` |
 | `matrix/pass2/base/data/books.json` | `archive/pass2/base/data/books.json` | `20b92a93228de73f10626fbc7543828c817006d754cb8de4d86433166779a484` |
@@ -2482,10 +2485,10 @@ Original paths are relative to `/mnt/project-files/`.
 | `matrix/pass2/base/nav.html` | `archive/pass2/base/nav.html` | `e99c07a17cf5cea02064980effb9edc27d00c510f91132bc37b861d2c2542dad` |
 | `matrix/pass2/base/words.html` | `archive/pass2/base/words.html` | `5fcb80bcace05bcfa7fc2dc4e811bcffc62ec18a943b17b6f4b35e064bd9261b` |
 | `matrix/pass2/base/words2.html` | `archive/pass2/base/words2.html` | `ac66475e64be9e0911fdd30e0e9ed52e4f94e4df62e7977229a9b484ca42b496` |
-| `matrix/pass2/brief-parts/idioms.md` | `instructions/pass2/brief-parts/idioms.md` | `5a3ddb6fbda10d3a8ba3737eaf52c52205cadfd47f819227c522e9d24bed0f84` |
-| `matrix/pass2/brief-parts/kinds.md` | `instructions/pass2/brief-parts/kinds.md` | `987cb7ae66e16fd9e21487db3ce94910f292a1a24d21a789193323032238de4c` |
-| `matrix/pass2/brief-parts/preamble.md` | `instructions/pass2/brief-parts/preamble.md` | `64364e8b5a7c2bd34483b822a5867eb325d9cf3427f821c0f9ab02b4b939b17e` |
-| `matrix/pass2/brief-parts/schema-notes.md` | `instructions/pass2/brief-parts/schema-notes.md` | `52f8d29abdbe8c446feb858db41407dab771cae9d39e30761b8ab795df0fc62f` |
+| `matrix/pass2/brief-parts/idioms.md` | `archive/pass2/instructions/brief-parts/idioms.md` | `5a3ddb6fbda10d3a8ba3737eaf52c52205cadfd47f819227c522e9d24bed0f84` |
+| `matrix/pass2/brief-parts/kinds.md` | `archive/pass2/instructions/brief-parts/kinds.md` | `987cb7ae66e16fd9e21487db3ce94910f292a1a24d21a789193323032238de4c` |
+| `matrix/pass2/brief-parts/preamble.md` | `archive/pass2/instructions/brief-parts/preamble.md` | `64364e8b5a7c2bd34483b822a5867eb325d9cf3427f821c0f9ab02b4b939b17e` |
+| `matrix/pass2/brief-parts/schema-notes.md` | `archive/pass2/instructions/brief-parts/schema-notes.md` | `52f8d29abdbe8c446feb858db41407dab771cae9d39e30761b8ab795df0fc62f` |
 | `matrix/pass2/briefs/1Chr.md` | `source/bible/1-chronicles/pass2/brief/1Chr.md` | `db6da384b5357a54d445c504bd80b8dbbf8dcb0cbfa1b0fbae665633de5325bc` |
 | `matrix/pass2/briefs/1Cor.md` | `source/bible/1-corinthians/pass2/brief/1Cor.md` | `e56d285730dfa0852b31b1d6c71429b02b43726e7da0d62fe9e9255ac8b81ade` |
 | `matrix/pass2/briefs/1En.md` | `source/pseudepigrapha/1-enoch/pass2/brief/1En.md` | `efb14b86a71b0fcd7f115e1d5677916df7bf97567d8eef8f0a00851e2b85d94c` |
@@ -2573,7 +2576,7 @@ Original paths are relative to `/mnt/project-files/`.
 | `matrix/pass2/briefs/Zech.md` | `source/bible/zechariah/pass2/brief/Zech.md` | `a02a80ec6fbab990a115771624d6653ed6db42fa9f80afb6c48b17af7e18fbed` |
 | `matrix/pass2/briefs/Zeph.md` | `source/bible/zephaniah/pass2/brief/Zeph.md` | `760b63c6d87c4b0f021011f3a4c91775e8dfcea8ecffa3b06a5ed788a830698c` |
 | `matrix/pass2/prep/MANIFEST.json` | `archive/pass2/prep/MANIFEST.json` | `9b42fcd1ede1c59b4356232cc5bd6a2a14154a8897793bf900b6b5d7ba5a8d7a` |
-| `matrix/pass2/prep/PART11.md` | `instructions/pass2/PART11.md` | `c653744e76b9cbcf93fe8186bf9b92576272a2f2006e70b44b4db24046d64baf` |
+| `matrix/pass2/prep/PART11.md` | `archive/pass2/instructions/PART11.md` | `c653744e76b9cbcf93fe8186bf9b92576272a2f2006e70b44b4db24046d64baf` |
 | `matrix/pass2/prep/batches.json` | `archive/pass2/prep/batches.json` | `f7c60a07de8f4874e13824e7a636a86a6d68a3b0d6ba7727e9fd7986450dd1c5` |
 | `matrix/pass2/prep/candidates/1Chr.json` | `source/bible/1-chronicles/pass2/prep/candidates/1Chr.json` | `3ca38e253ddba52d766079f274cdfa8258e5e8fdc489c83f02d431b52eab9b54` |
 | `matrix/pass2/prep/candidates/1Cor.json` | `source/bible/1-corinthians/pass2/prep/candidates/1Cor.json` | `1fc6063108fc1e416f4f1ead8365e2639be7495ebfc966f83f477625a5304fc5` |
