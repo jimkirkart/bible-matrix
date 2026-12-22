@@ -28,8 +28,6 @@ Within a book's folder:
 2. Add to a log only at its end.
 3. Write notes that a reader who was not present can follow.
 
-## Branches
-
-All new work is done on a branch, never directly on `main`. The steps are in the [repository README](../README.md#working-on-branches).
+## Origin of the files
 
 [MANIFEST.md](MANIFEST.md) gives the original location and checksum of every file that was moved here on 22 December 2026.

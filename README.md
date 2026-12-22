@@ -7,7 +7,7 @@ This repository is the complete website. Every page, script, font and data file 
 ## Opening and hosting
 
 - **From disk:** open `index.html` in a current browser (Chrome, Edge, Firefox or Safari). No server is needed.
-- **On GitHub Pages:** choose Settings > Pages > Source > GitHub Actions once. Every merge into `main` then deploys the website (see "Working on branches").
+- **On GitHub Pages:** choose Settings > Pages > Source > GitHub Actions once. Every merge into `main` then deploys the website (see "Deployment and releases").
 
 The site opens on the reading view.
 
@@ -27,15 +27,7 @@ The site opens on the reading view.
 - `working-directory/` holds the log of all work: the analysts' notes for every book, sources, research, instructions and archive. It is visible in the repository but never appears in the website. Its [README](working-directory/README.md) states where each kind of note is written.
 - `tools/` holds the scripts that produce the data.
 
-## Working on branches
-
-`main` always holds the current published version. All new work, whether on the website or in `working-directory/`, is done on a branch:
-
-1. Start from an up-to-date `main` and create a branch named for the work: `git switch main`, `git pull`, then `git switch -c work/<short-description>`, for example `work/pass-3-matthew`.
-2. Commit after every completed work item, and push the branch: `git push -u origin work/<short-description>`. A commit is backed up only once it has been pushed.
-3. When the work is complete, open a pull request on GitHub and merge it into `main`.
-
-A folder has one branch checked out at a time. Commit all work before switching branches, and do not switch while another contributor is working in the same folder.
+## Deployment and releases
 
 Each merge into `main` runs `.github/workflows/pages.yml`, which does two things:
 
