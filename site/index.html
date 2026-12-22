@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<script src="assets/js/offline.js"></script>
+<script src="assets/js/index-start.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Holy Bible matrix (Pass 2, in progress)</title>
+<meta name="claude:search" content="A searchable research database of the passages the biblical text makes about itself, God, humanity, history and reality, read from the Hebrew and Greek texts across the whole canon, one row per passage. Readers filter by corpus, book, speaker, subject, topic, form, purpose clauses, the text's own priority statements, uncertainty flags and background notes on culture and language; read the full original and English text of each passage; open it in other translations and interlinears; and follow cross-references between passages or open them in a network graph. It resembles a scholarly concordance or critical apparatus.">
+<link rel="stylesheet" href="assets/css/index.css">
+<script src="assets/js/p2ui.js"></script>
+<script src="assets/js/site.js"></script>
+</head>
+<body>
+<header class="band">
+<div class="top"><h1>The Holy Bible matrix (Pass 2, in progress)</h1><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="read.html">Read by unit</a><a class="btn" id="gopen" href="graph.html">Open the network graph</a><a class="btn" href="idioms.html">Appendix: idioms</a></div></div>
+<p class="lede">Pass 2 (in progress) of a whole-canon reading. Books that Pass 2 has completed show their revised passages, sections and synopses; every other passage keeps its first reading and is marked "Pass 1 (not yet revised)". The reading: each passage records one statement the text makes, read from the Hebrew (Westminster Leningrad Codex) and the Greek (SBL Greek New Testament; Swete's Septuagint for the Deuterocanon), with its speaker, form, purpose and priority statements, the cross-references the text itself makes, and background notes on culture and language. Each passage gives the full original text and a full English text of its passage, with links to other translations and interlinears. Passages are working readings, not conclusions; flagged passages await the uncertainty review. The Deuterocanon, the Orthodox additions, 1 Enoch and Jubilees are included; for 2 Esdras, 1 Enoch and Jubilees only an English translation is available here, and this is marked on each passage.</p>
+<div class="figs" id="figs"><div><b>Loading</b><span id="prog">Fetching data</span></div></div>
+<div id="ribbons" aria-label="Coverage of passages across the canon, grouped by corpus"></div>
+<div class="shade sans" role="group" aria-label="Shade the ribbons by"><span>Shade ribbons by:</span><button type="button" data-m="n" aria-pressed="true">Number of passages</button><button type="button" data-m="s" aria-pressed="false">Speaker</button></div>
+<p class="key" id="rkey"></p><div class="lg" id="rlg"></div>
+<details class="corp viz" id="v-tl"><summary>Transpired / Authored / Read <span>one set of lanes per book</span></summary><div class="vbody" id="tl"></div></details>
+<details class="corp viz" id="v-arc"><summary>Cross-references between books (arc diagram) <span>all books on one line</span></summary><div class="vbody"><div class="ctl"><label>Show book pairs with at least <select id="arcmin"><option>1</option><option selected>3</option><option>10</option><option>25</option></select> references</label><button type="button" id="arctb">Show as table</button></div><div id="arc"></div><div id="arct"></div></div></details>
+<details class="corp viz" id="v-hm"><summary>Topics by book (heat map) <span>share of each book's passages carrying a topic</span></summary><div class="vbody"><div class="ctl"><label>Topics shown <select id="hmn"><option>20</option><option selected>40</option><option>80</option></select></label><label>Topic <input id="hmq" list="topics" placeholder="add a topic" style="min-height:36px;font:14px 'Source Sans 3',sans-serif;padding:4px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink)"></label><button type="button" id="hmtb">Show as table</button></div><div class="hm-wrap" id="hm"></div><div id="hmt"></div></div></details>
+<div class="tip" id="tip" hidden></div>
+</header>
+<main class="wrap">
+<aside class="rail">
+<label for="q">Search passages, glosses, original text</label><input id="q" type="search" placeholder="e.g. covenant, marriage, לְמַעַן, ἵνα">
+<label for="fc">Corpus</label><select id="fc"></select>
+<label for="fb">Book</label><select id="fb"></select>
+<label for="fs">Speaker</label><select id="fs"></select><label for="ff">Form <a href="kinds.html" style="font-weight:400;font-size:13px">(glossary)</a></label><select id="ff"></select><label for="fk">Content</label><select id="fk"></select>
+<label for="fj">Subject</label><select id="fj"></select>
+<label for="ft">Topic (type to search)</label><input id="ft" list="topics" placeholder="e.g. marriage"><datalist id="topics"></datalist>
+<label for="fm">Background notes</label><select id="fm"><option value="">Any</option><option value="any">Has background notes</option></select>
+<label class="chk"><input type="checkbox" id="cp"> Purpose or reason clause</label>
+<label class="chk"><input type="checkbox" id="cr"> Text's own priority statement</label>
+<label class="chk"><input type="checkbox" id="ce"> Text evaluates a person</label>
+<label class="chk"><input type="checkbox" id="ct"> Statements about the text</label>
+<label class="chk"><input type="checkbox" id="cf"> Flagged as uncertain</label>
+<label class="chk"><input type="checkbox" id="cd"> Textual divergence noted</label>
+<p><button id="clr" type="button">Clear filters</button></p>
+<details><summary>Method and sources</summary><p>Hebrew from the <a href="https://github.com/openscriptures/morphhb">Open Scriptures Hebrew Bible</a> (WLC with morphology); Greek from <a href="https://github.com/morphgnt/sblgnt">MorphGNT SBLGNT</a>. Purpose markers (לְמַעַן, בַּעֲבוּר, לְבִלְתִּי, ἵνα, ὅπως) were extracted by lemma and each classified from its syntax. Links record only connections the text makes visible; inbound links are computed. Subjects and topics locate passages and carry no weight. Topics were assigned by the analysts per passage and unified only by spelling and plural forms. The priority slot quotes the text's own comparative or superlative wording; nothing is computed from it.</p>
+<p>English: JPS 1917 (<a href="https://ebible.org/details.php?id=engjps">eBible.org transcription</a>, supplemented from <a href="https://github.com/scrollmapper/bible_databases">Scrollmapper</a>), ASV 1901 and KJV Apocrypha (Scrollmapper), and the <a href="https://ebible.org/study/content/texts/englxxup/about.html">Updated Brenton Septuagint</a> for Tobit, Greek Esther, 3-4 Maccabees and the Prayer of Manasseh (all public domain). Old Testament verse numbers follow the Hebrew text, which differs from English Bibles in places (e.g. psalm superscriptions, Lev 5:20-26, Joel 3, Mal 3:19-24); translation links convert to English numbering automatically.</p></details>
+</aside>
+<section class="list" aria-label="Passages"><div class="count" id="count"></div><div id="rows"></div><div class="more"><button id="more" type="button" hidden>Show more</button></div></section>
+<article class="det" id="det" aria-live="polite"><p class="empty">Select a passage to see its full record.</p></article>
+</main>
+<script src="assets/js/index.js"></script>
+</body>
+</html>

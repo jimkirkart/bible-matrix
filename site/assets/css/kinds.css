@@ -1,0 +1,8 @@
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#16181d,#e6e6e3);--mute:light-dark(#5d626b,#9da2aa);--rule:light-dark(#dcdde0,#2c3036);--acc:light-dark(#2b3a67,#9fb0e6);--soft:light-dark(#f3f4f7,#1b1e23)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif}
+main{max-width:760px;margin:0 auto;padding:28px max(4vw,16px) 60px}
+a{color:var(--acc)} .back{font:15px "Source Sans 3",sans-serif}
+h1{font-weight:600;font-size:28px;margin:12px 0 6px} .lead{color:var(--mute);margin:0 0 18px}
+ol{padding-left:28px} li{margin:0 0 14px;scroll-margin-top:16px} li:target{background:var(--soft);outline:6px solid var(--soft)}
+h2{font:600 17px "Source Sans 3",sans-serif;margin:0} li p{margin:2px 0} .d{color:var(--mute);font-size:15.5px}
+.p{font:600 12px "Source Sans 3",sans-serif;color:var(--mute);margin-left:6px;text-transform:uppercase;letter-spacing:.04em}

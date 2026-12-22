@@ -4,11 +4,11 @@ layout: the citing passage with its full text, the cited verses with their full 
 (English verse numbering), then the relation and the analyst's note. Each reference opens the
 graph at that passage. Writes BUILD/formulas.html and /mnt/project-files/lists/citation-formulas.md.
 Usage: python3 formulas.py BUILD_DIR"""
-import sys, html, json, re, collections
+import sys, html, json, os, re, collections
 B = sys.argv[1].rstrip('/') + '/'
 H = lambda x: html.escape(str(x))
 IX = json.load(open(B + 'data/index.json'))
-NAMES = dict(re.findall(r"'?([0-9A-Za-z]+)'?:\['([^']+)'", open(B + 'read.html', encoding='utf-8').read()))
+NAMES = dict(re.findall(r"'?([0-9A-Za-z]+)'?:\['([^']+)'", open(os.path.join(os.path.dirname(__file__), '..', 'site', 'assets', 'js', 'read.js'), encoding='utf-8').read()))
 ORDER = [b for k in IX['corpora'] for b in k['books']]
 TYPES = {'quotation': 'Quotation', 'formula': 'Formula citation', 'fulfillment': 'Fulfilment'}
 FORM = re.compile(r"according to the scriptures?|\b(?:as )?it (?:is|was|hath been|has been) written|"
@@ -96,10 +96,12 @@ for b in rows:
     if b not in NT: continue
     for e, l in rows[b]: seen[e['id']] = e
 recs = sorted(seen.values(), key=lambda e: (BI.get(e['book'], 999), num(e['ref']), e['id']))
-h = ['<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Quotations and fulfilments</title>',
-     '<style>body{margin:0;font:17px/1.6 "Source Serif 4",Georgia,serif;color:#1d2230;background:#fff}main{max-width:900px;margin:0 auto;padding:16px 20px 60px}h1{font-size:28px;margin:12px 0}p.note{color:#555}'
-     'a.rec{display:block;color:inherit;text-decoration:none;border-bottom:1px solid #dcdde0;padding:10px 6px;border-radius:4px}a.rec:hover{background:#f3f4f7}'
-     '.rf{font:600 14px "Source Sans 3",system-ui,sans-serif;color:#2b3a67;margin-bottom:2px}.vl{margin:1px 0}.vn{font:600 12px "Source Sans 3",sans-serif;color:#5d626b;display:inline-block;min-width:34px}</style></head><body><main>',
+h = ['<!DOCTYPE html><html lang="en"><head>',
+     '<link rel="stylesheet" href="assets/css/fonts.css">',
+     '<script src="assets/js/offline.js"></script>',
+     '<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Quotations and fulfilments</title>',
+     '<link rel="stylesheet" href="assets/css/formulas.css"><script src="assets/js/site.js"></script>',
+     '</head><body><main>',
      '<h1>Quotations and fulfilments in the New Testament</h1>',
      f'<p class="note">The {len(recs)} New Testament passages that the analysts recorded as declaring Scripture fulfilled, citing it as written, or quoting it directly, in canonical order. Select a passage to open it in the network graph, where its links and the side-by-side view are shown.</p>']
 md = ['# Quotations and fulfilments in the New Testament', '']

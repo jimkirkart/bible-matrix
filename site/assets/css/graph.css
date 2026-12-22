@@ -1,0 +1,68 @@
+.lkemb #gbar,.lkemb .top{display:none!important}.lkemb body{padding-top:0!important}
+@media (max-width:760px){
+ header .top h1{font-size:20px}header .top .navb{display:none}
+ #stage{height:calc(100vh - 140px)!important;height:calc(100svh - 140px)!important;touch-action:none}
+ #zbk{display:inline-flex!important}body.fsheet #side{position:fixed;left:0;right:0;bottom:0;height:52svh;overflow:auto;z-index:70;background:var(--bg,#fff);border-top:2px solid #2b3a67;box-shadow:0 -6px 18px rgba(0,0,0,.18);padding:6px 12px 24px;overscroll-behavior:contain}body.fsheet #side>h2,body.fsheet #side>p,body.fsheet #side>.acts{display:none}body.fsheet #zoomw{position:fixed;bottom:calc(52svh + 8px);right:8px;z-index:71}body.fsheet #zbk{background:#2b3a67;color:#fff}#cols{overflow:hidden!important;touch-action:none}#svg{touch-action:none}
+ #cols svg text{font-size:15px}#cols svg .colh{font-size:14px}
+ header .top .legend,header .lg{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap}
+ header .top h1{font-size:17px!important}
+}
+/* VOICE: formal and quiet; the companion map to the matrix.
+   IDEA: direction is position: what cites sits on the left, what is cited sits on the right, so every view reads left to right.
+   COLOUR and TYPE: same ground and ink as the matrix; five corpus hues; Source Sans for labels, Source Serif for headings.
+   LAYOUT: header with breadcrumb and controls; graph canvas filling the width; side panel listing the connections as text. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#16181d,#e6e6e3);--mute:light-dark(#5d626b,#9da2aa);--rule:light-dark(#dcdde0,#2c3036);--acc:light-dark(#2b3a67,#9fb0e6);--soft:light-dark(#f3f4f7,#1b1e23);--edge:light-dark(#8a8f99,#6b707a);
+--c-torah:light-dark(#0b6aa8,#5fb0e8);--c-fp:light-dark(#c0501a,#f0905a);--c-lp:light-dark(#1d8160,#55c79f);--c-wr:light-dark(#8e4f9e,#cf95dc);--c-nt:light-dark(#9a7400,#e2b93b);--c-dc:light-dark(#5b6470,#aab3bf)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+header{padding:16px max(3vw,14px) 10px;border-bottom:1px solid var(--rule)}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+h1{font:600 clamp(24px,3vw,34px)/1.1 "Source Serif 4",serif;margin:0}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 6px;font-size:15px}
+.crumb button{border:0;background:none;color:var(--acc);text-decoration:underline;padding:0 2px;min-height:32px;font:inherit;cursor:pointer}
+.crumb span{color:var(--mute)}
+.btn,button.b{font:600 14px "Source Sans 3",sans-serif;min-height:40px;padding:0 12px;border:1px solid var(--acc);background:var(--bg);color:var(--acc);border-radius:4px;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px;color:var(--mute)}
+.ctl label{display:flex;gap:6px;align-items:center;min-height:32px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute)}.leg i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 320px;height:calc(100vh - 150px);min-height:480px}
+#stage{position:relative;overflow:hidden;border-right:1px solid var(--rule);touch-action:none}
+svg{width:100%;height:100%;display:block;cursor:default}
+svg.pan{cursor:default}
+.node{cursor:crosshair}.ringl{font-family:'Source Sans 3',sans-serif;font-weight:700;fill:var(--mute);pointer-events:none}.node text{font:12px "Source Sans 3",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:3px;pointer-events:none}
+.node circle{stroke:var(--bg);stroke-width:1.5px}
+.node.hl circle{stroke:var(--ink);stroke-width:3px}
+.node.dim{opacity:.25}
+line.e{stroke:var(--edge);stroke-opacity:.55;vector-effect:non-scaling-stroke}line.e.dim{stroke-opacity:.08}line.e.hl{stroke:var(--acc);stroke-opacity:.9}
+#tip{position:absolute;pointer-events:none;max-width:340px;background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:8px 10px;font-size:14px;box-shadow:0 2px 10px #0002;display:none}
+#tip b{color:var(--acc)}
+.side{padding:12px 14px;overflow:auto;font-size:14px}
+.side h2{font:600 18px "Source Serif 4",serif;margin:0 0 6px}
+.side p{color:var(--mute);margin:4px 0 10px}
+.side ul{list-style:none;padding:0;margin:0}.side li{border-bottom:1px dotted var(--rule);padding:6px 0}
+.side li button{border:0;background:none;color:var(--acc);text-decoration:underline;cursor:pointer;font:inherit;padding:0;text-align:start}
+.zoom{position:absolute;right:10px;bottom:10px;display:flex;gap:6px}
+.zoom button{width:40px;justify-content:center}
+a{color:var(--acc)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media(max-width:900px){.main{grid-template-columns:1fr;height:auto}#stage{height:70vh;border-right:0;border-bottom:1px solid var(--rule)}}
+
+:root{--in:light-dark(#0f7f86,#4cc9cf);--out:light-dark(#b8325a,#f07a9a)}
+.seg{display:inline-flex;border:1px solid var(--acc);border-radius:4px;overflow:hidden}
+.seg button{border:0;background:var(--bg);color:var(--acc);font:600 14px "Source Sans 3",sans-serif;min-height:36px;padding:0 12px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--bg)}
+.seg button+button{border-left:1px solid var(--acc)}
+#cols{position:absolute;inset:0;overflow:auto;display:none}
+#cols svg{height:auto}
+.row{cursor:pointer}.row text{font:13px "Source Sans 3",sans-serif;fill:var(--ink)}.row .n{fill:var(--mute);font-size:12px}
+.row rect.hit{fill:transparent}.row:hover rect.hit,.row:focus rect.hit{fill:var(--soft)}
+.row:focus{outline:none}.row:focus-visible rect.hit{stroke:var(--acc);stroke-width:2px}
+path.l{fill:none;stroke-opacity:.45}path.l.in{stroke:var(--in)}path.l.out{stroke:var(--out)}
+path.l.par{stroke-dasharray:4 3}path.l.hl{stroke-opacity:.95}path.l.dim{stroke-opacity:.08}
+.ctr rect{fill:var(--soft);stroke:var(--acc);stroke-width:1.5px}.ctr text{font:600 15px "Source Serif 4",serif;fill:var(--ink)}
+.colh{font:600 13px "Source Sans 3",sans-serif;fill:var(--mute);letter-spacing:.02em}
+.dir-in{color:var(--in);font-weight:600}.dir-out{color:var(--out);font-weight:600}
+.side .pair{border-bottom:1px dotted var(--rule);padding:8px 0}
+.side .pair .q{color:var(--mute);font-size:13px}
+.side .acts{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.navb{display:flex;gap:8px;align-items:center;flex-wrap:wrap}

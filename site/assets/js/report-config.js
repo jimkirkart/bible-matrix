@@ -1,4 +1,4 @@
-/* Where the "report a problem" forms send a report. Running setUp in report-setup/Code.gs prints the
+/* Where the "report a problem" forms send a report. Running setUp in integrations/report-relay/Code.gs prints the
    complete text of this file. The values are public addresses, not secrets. The GitHub key never belongs here. */
 window.REPORT_FORM = {
   "action": "https://docs.google.com/forms/d/e/1FAIpQLSfhJKDiVZXm8bfVuExW3GicRfk8zcL_G1R0dTPpBjGHLkC94g/formResponse",

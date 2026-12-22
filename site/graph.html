@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<script src="assets/js/offline.js"></script>
+<script src="assets/js/graph-embed.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Holy Bible matrix: network graph</title>
+<meta name="claude:search" content="An interactive network graph of the cross-references the biblical text makes between its own passages, drawn from the Holy Bible matrix. Readers move from the whole canon (books linked by the number of cross-references) to a book's chapters and then to individual passages and their linked passages, drag nodes to untangle them, and open any passage in the matrix.">
+<link rel="stylesheet" href="assets/css/graph.css">
+<script src="assets/js/graph_p2.js"></script>
+<script src="assets/js/site.js"></script>
+</head>
+<body>
+<header>
+<div class="top"><h1>Network graph of the text's cross-references</h1><div class="navb"><button class="b" type="button" id="bk">Back</button><a class="btn" id="back" href="read.html">Read by unit</a></div></div>
+<nav class="crumb" id="crumb" aria-label="Path"></nav>
+<div class="ctl">
+<span id="dirw" class="seg" role="group" aria-label="Direction"><button type="button" data-d="both">Both directions</button><button type="button" data-d="in">Cited by (inbound)</button><button type="button" data-d="out">Cites (outbound)</button></span>
+<label id="minw">Hide book links with fewer than <input id="min" type="range" min="1" max="40" value="3" style="width:110px"> <b id="minv">3</b> references</label>
+<button class="b" type="button" id="unpin">Release dragged nodes</button>
+</div>
+<div class="leg" id="leg"></div>
+</header>
+<div class="main">
+<div id="stage"><svg id="svg" role="img" aria-label="Network graph of books"><g id="vp"><g id="E"></g><g id="N"></g></g></svg><div id="cols"></div><div id="tip"></div>
+<div class="zoom" id="zoomw"><button class="b" type="button" id="zin" aria-label="Zoom in">+</button><button class="b" type="button" id="zout" aria-label="Zoom out">−</button><button class="b" type="button" id="zfit" aria-label="Fit">Fit</button><button class="b" type="button" id="zbk" aria-pressed="false" style="display:none">Books</button></div></div>
+<aside class="side" id="side"><p>Loading</p></aside>
+</div>
+<script src="assets/js/graph.js"></script>
+</body>
+</html>

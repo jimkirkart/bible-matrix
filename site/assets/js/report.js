@@ -1,6 +1,6 @@
 /* Reader reports, on computers only: a right-click opens a menu with three kinds of report (text issue, website
    bug, feature request), each with its own short form. The report is sent to a Google Form (report-config.js);
-   the script attached to that form opens the GitHub issue (report-setup/). Shift + right-click opens the
+   the script attached to that form opens the GitHub issue (integrations/report-relay/). Shift + right-click opens the
    browser's own menu. Phones and tablets are unaffected. */
 (function () {
   const NAMES = {Gen:'Genesis',Exod:'Exodus',Lev:'Leviticus',Num:'Numbers',Deut:'Deuteronomy',Josh:'Joshua',Judg:'Judges',Ruth:'Ruth','1Sam':'1 Samuel','2Sam':'2 Samuel','1Kgs':'1 Kings','2Kgs':'2 Kings','1Chr':'1 Chronicles','2Chr':'2 Chronicles',Ezra:'Ezra',Neh:'Nehemiah',Esth:'Esther',Job:'Job',Ps:'Psalms',Prov:'Proverbs',Eccl:'Ecclesiastes',Song:'Song of Songs',Isa:'Isaiah',Jer:'Jeremiah',Lam:'Lamentations',Ezek:'Ezekiel',Dan:'Daniel',Hos:'Hosea',Joel:'Joel',Amos:'Amos',Obad:'Obadiah',Jonah:'Jonah',Mic:'Micah',Nah:'Nahum',Hab:'Habakkuk',Zeph:'Zephaniah',Hag:'Haggai',Zech:'Zechariah',Mal:'Malachi',

@@ -8,7 +8,7 @@ that each kind of speaker speaks, from the same speech spans
 span is the narrator's, which the pages leave uncoloured. The overviews
 therefore show exactly the colours of the text, in their true proportions.
 Writes BUILD/data/spk.json, and SITE/data/spk.js when SITE is given. BUILD may
-also be the site folder itself, whose data files are the packed data/*.js.
+also be the website folder, site/, itself, whose data files are the packed data/*.js.
 """
 import json, os, sys
 

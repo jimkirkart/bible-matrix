@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pack a matrix data build into this site's data folder.
+"""Pack a matrix data build into the website's data folder, site/data.
 
 Usage: python3 tools/build.py BUILD_DIR
 
@@ -12,7 +12,7 @@ in this repository and are not touched.
 import json, os, shutil, sys
 
 src = os.path.realpath(sys.argv[1])
-out = os.path.realpath(os.path.join(os.path.dirname(__file__), '..'))
+out = os.path.realpath(os.path.join(os.path.dirname(__file__), '..', 'site'))
 ddir = os.path.join(out, 'data')
 if os.path.isdir(ddir):
     shutil.rmtree(ddir)

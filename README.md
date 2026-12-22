@@ -2,11 +2,11 @@
 
 The Holy Bible matrix is a research database of the statements the biblical text makes about itself, about God, about humanity, about history and about reality. It covers 86 books: the 66 books of the Protestant canon, the Apocrypha, 1 Enoch and Jubilees. Each passage is read from the Hebrew, Aramaic or Greek text and records its speaker, literary form, purpose and priority statements, the cross-references the text itself makes, background notes, and the full original and English text. Books that Pass 2 has completed show their revised passages, sections and synopses at every level; every other book keeps its first reading, marked "Pass 1 (not yet revised)".
 
-This repository is the complete website. Every page, script, font and data file is in it: the site fetches no Bible, matrix or link data from anywhere, and the only outside addresses are ordinary links to other translations and reference sites, and the form to which a reader's own report is sent.
+The folder `site/` is the complete website. Every page, script, font and data file is in it: the website fetches no Bible, matrix or link data from anywhere, and the only outside addresses are ordinary links to other translations and reference sites, and the form to which a reader's own report is sent.
 
 ## Opening and hosting
 
-- **From disk:** open `index.html` in a current browser (Chrome, Edge, Firefox or Safari). No server is needed.
+- **From disk:** open `site/index.html` in a current browser (Chrome, Edge, Firefox or Safari). No server is needed.
 - **On GitHub Pages:** choose Settings > Pages > Source > GitHub Actions once. Every merge into `main` then deploys the website (see "Deployment and releases").
 
 The site opens on the reading view.
@@ -35,16 +35,23 @@ The table lists every item that may exist at the top level. Anything else there 
 
 | Item | Purpose |
 |---|---|
-| `read.html`, `index.html`, `graph.html`, `formulas.html`, `words.html`, `words2.html`, `kinds.html`, `idioms.html` | The pages of the website, described under "Opening and hosting" |
-| `site.js`, `links.js`, `graph_p2.js`, `p2ui.js`, `offline.js`, `report.js`, `report-config.js` | The scripts of the website, described under "How it is built" |
-| `data/`, `fonts/` | The data files and fonts of the website |
+| `site/` | The published website, and nothing else |
 | `working-directory/` | The log of all work: the analysts' notes for every book, sources, research, instructions and archive. It is visible in the repository but never appears in the website. Its [README](working-directory/README.md) states where each kind of note is written. |
-| `tools/` | The scripts that produce the data |
-| `report-setup/` | The script that turns reader reports into GitHub issues, with its [setup instructions](report-setup/README.md). It is not part of the website. |
+| `tools/` | The scripts that rebuild `site/data/` |
+| `integrations/` | Services outside the website that work with it. `report-relay/` holds the Google script that turns reader reports into GitHub issues, with its [setup instructions](integrations/report-relay/README.md). |
 | `README.md` | This document |
-| `.github/` | The workflow that publishes the website and its releases |
-| `.nojekyll` | Tells GitHub Pages to publish the files exactly as they are |
+| `.github/workflows/` | The workflows that publish the website, its previews and its releases |
 | `.git` | Git's own records; never edited by hand |
+
+Within `site/`:
+
+| Item | Purpose |
+|---|---|
+| `site/*.html` | The pages, described under "Opening and hosting". A page holds its text and structure only. |
+| `site/assets/css/` | The styles: `fonts.css` for every page, and one file named after each page. `words.css` serves both glossaries of terms. |
+| `site/assets/js/` | The scripts, described under "How it is built" |
+| `site/assets/fonts/` | The font files |
+| `site/data/` | The Bible, matrix and link data |
 
 All work in the repository is permanent work, committed on its branch. By-products such as test downloads and build output never enter either laptop folder; agents keep them in the operating system's temporary directory, outside the repository. An agent never asks the project director whether to delete something that an agent created.
 
@@ -110,7 +117,7 @@ Each merge into `main` runs `.github/workflows/pages.yml`, which does two things
 - It deploys the website to GitHub Pages, at https://jimkirkart.github.io/bible-matrix/.
 - It publishes a new numbered release (`v1`, `v2` and so on) with `holy-bible-matrix-site.zip`, a complete copy of the website that opens from disk without a server. Earlier releases are kept, so every version can be recovered.
 
-Neither the deployed website nor that zip contains `working-directory/`. A new kind of website file or folder must be added to the collecting step of both `pages.yml` and `deploy.yml`.
+Neither the deployed website nor that zip contains `working-directory/`. Both are made from `site/` alone, so everything placed in `site/` is published and nothing outside it is.
 
 ### Previews
 
@@ -121,12 +128,15 @@ Each push to a `site/<change>` branch runs `.github/workflows/deploy.yml`, which
 
 ## How it is built
 
-- `site.js` holds the shared toolbar (Back, Read, Graph, Matrix and the menu), the one Back history and the one unit identity that every view keeps; `links.js` draws the cross-references beside the text; `graph_p2.js` and `p2ui.js` add the Pass 2 fields to the graph and the matrix.
-- Each data file is stored once, as `data/X.js`, which places the JSON text in `window.__D`. `offline.js` answers each page's request for `data/X.json` from that file and refuses any request to another site, except a reader's report to the address in `report-config.js`.
-- `report.js` adds the right-click menu for reader reports on computers.
-- The fonts (Source Serif 4, Source Sans 3, Frank Ruhl Libre, GFS Didot, Noto Serif, Noto Serif Hebrew; SIL Open Font License) are in `fonts/`.
+The scripts are in `site/assets/js/`.
 
-The `tools/` folder holds the scripts that produce the data, not the pages. When more books finish Pass 2, the data is rebuilt into a working folder of JSON files and then packed into `data/`:
+- `site.js` holds the shared toolbar (Back, Read, Graph, Matrix and the menu), the one Back history and the one unit identity that every view keeps; `links.js` draws the cross-references beside the text; `graph_p2.js` and `p2ui.js` add the Pass 2 fields to the graph and the matrix.
+- `read.js`, `graph.js`, `index.js`, `words.js` and `words2.js` are the main scripts of the pages of the same name. `index-start.js` opens the reading view when no passage is named, and `graph-embed.js` adapts the graph when it is opened inside the reading view.
+- Each data file is stored once, as `site/data/X.js`, which places the JSON text in `window.__D`. `offline.js` answers each page's request for `data/X.json` from that file and refuses any request to another site, except a reader's report to the address in `report-config.js`.
+- `report.js` adds the right-click menu for reader reports on computers.
+- The fonts (Source Serif 4, Source Sans 3, Frank Ruhl Libre, GFS Didot, Noto Serif, Noto Serif Hebrew; SIL Open Font License) are in `site/assets/fonts/`.
+
+The `tools/` folder holds the scripts that produce the data, not the pages. When more books finish Pass 2, the data is rebuilt into a working folder of JSON files and then packed into `site/data/`:
 
 ```
 python3 tools/pass2.py PASS1_BUILD PASS2_WORK BUILD      # merge Pass 2 records into the Pass 1 data
@@ -134,8 +144,8 @@ python3 tools/reader_data.py BUILD WORDS_DIR PASS2_WORK   # word index for the r
 python3 tools/gloss.py BUILD STRONGS_DIR                  # dictionary glosses for the reading view
 python3 tools/spk.py BUILD                                # speaker ribbons
 python3 tools/anchors.py BUILD                            # verse anchors of each cross-reference
-python3 tools/formulas.py BUILD                           # writes BUILD/formulas.html; copy it into this folder
-python3 tools/build.py BUILD                              # pack BUILD/data/*.json into data/*.js
+python3 tools/formulas.py BUILD                           # writes BUILD/formulas.html; copy it into site/
+python3 tools/build.py BUILD                              # pack BUILD/data/*.json into site/data/*.js
 ```
 
 ## Texts and their sources

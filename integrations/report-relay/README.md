@@ -26,12 +26,12 @@ The key allows its holder to do one thing: read and write issues in this reposit
 
 1. Select **Editor** (`< >`) at the left. In the toolbar above the text, choose **setUp** in the list of functions, then select **Run**.
 2. Google asks for permission. Select **Review permissions** and the account. Google warns that it has not verified the app, because the script is private: select **Advanced**, then **Go to … (unsafe)**, then **Allow**.
-3. The execution log appears below the text. It prints the new contents of `report-config.js`, beginning with `window.REPORT_FORM`.
+3. The execution log appears below the text. It prints the new contents of `site/assets/js/report-config.js`, beginning with `window.REPORT_FORM`.
 4. If the log ends with "Setup is complete", continue with part 4. If it says "ONE STEP REMAINS", open the address it prints, set the form's responders to **Anyone with the link**, and run **setUp** again.
 
 ## 4. Connect the website
 
-Replace the whole text of `report-config.js`, in the main folder of the website, with the text from the log. These values are public addresses and contain no secret. The connection works once the change is on the website.
+Replace the whole text of `site/assets/js/report-config.js` with the text from the log. These values are public addresses and contain no secret. The connection works once the change is on the website.
 
 To test it, right-click a verse, send a report, and look for it in the [issue list](https://github.com/jimkirkart/bible-matrix/issues). It normally arrives within a minute.
 
@@ -43,4 +43,4 @@ To test it, right-click a verse, send a report, and look for it in the [issue li
 - Every report, including those beyond the limit, stays in the Google Form "Holy Bible matrix: reader reports", under **Responses**.
 - If GitHub refuses a report, for example because the key has expired, the report waits in the form and is sent with the next one. To send waiting reports at once, run **onReport** in the script editor. Google sends the script's owner an email when a run fails.
 
-To stop all reports, open the Google Form and stop accepting responses. To remove the menu, delete the last two lines of `site.js`.
+To stop all reports, open the Google Form and stop accepting responses. To remove the menu, delete the last two lines of `site/assets/js/site.js`.

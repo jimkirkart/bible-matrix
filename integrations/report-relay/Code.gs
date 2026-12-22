@@ -45,7 +45,7 @@ function setUp() {
   if (FIELDS.some(f => !fields[f])) throw new Error('The form does not have all of its fields. Delete the script property FORM_ID and run setUp again.');
   const view = form.getPublishedUrl();
 
-  console.log('Replace the whole text of report-config.js with the following:\n\nwindow.REPORT_FORM = ' + JSON.stringify({action: view.replace(/\/viewform.*$/, '/formResponse'), fields}, null, 2) + ';\n');
+  console.log('Replace the whole text of site/assets/js/report-config.js with the following:\n\nwindow.REPORT_FORM = ' + JSON.stringify({action: view.replace(/\/viewform.*$/, '/formResponse'), fields}, null, 2) + ';\n');
 
   // Visit the form as a stranger would: a redirect to the sign-in page means that readers could not send reports.
   const visit = UrlFetchApp.fetch(view, {followRedirects: false, muteHttpExceptions: true});

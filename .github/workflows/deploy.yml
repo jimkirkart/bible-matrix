@@ -47,23 +47,19 @@ jobs:
           fetch-depth: 0
           filter: blob:none
           sparse-checkout: |
-            data
-            fonts
             site
-      - name: Collect main and the previews (website files only)
+      - name: Collect site/ from main and from each preview branch
         run: |
           collect() { # branch, folder
             mkdir -p "$2"
-            if git cat-file -e "$1:site/index.html" 2> /dev/null; then # the website is in site/
-              git archive "$1:site" | tar -x -C "$2"; return
-            fi
-            git archive "$1" -- ':(glob)*.html' ':(glob)*.js' data fonts | tar -x -C "$2"
+            git archive "$1:site" | tar -x -C "$2"
           }
           collect origin/main _site
           git for-each-ref --format='%(refname:lstrip=3)' refs/remotes/origin/site/ | while read -r branch; do
             change="${branch#site/}"
             if git merge-base --is-ancestor "origin/$branch" origin/main; then echo "Merged, no preview: $branch"; continue; fi
             if [[ ! "$change" =~ ^[A-Za-z0-9][A-Za-z0-9._-]*$ ]]; then echo "::warning::No preview for $branch: use only letters, digits, dots and hyphens after site/"; continue; fi
+            if ! git cat-file -e "origin/$branch:site/index.html"; then echo "::warning::No preview for $branch: the website is not in its site/ folder"; continue; fi
             collect "origin/$branch" "_site/preview/$change"
             if [ "$(du -sm _site | cut -f1)" -gt 900 ]; then # GitHub Pages allows 1 GB; main must always fit
               rm -r "_site/preview/$change"; echo "::warning::No preview for $branch: the published site would pass 900 MB"; continue
