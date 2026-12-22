@@ -22,7 +22,7 @@ Working in a clone of the repository, as the cloud analysts do, is the establish
 | Research that covers more than one book | `research/` |
 | Settled facts, such as the order of writing | `facts/` |
 | Instructions and briefs | `instructions/` |
-| Retired material | `archive/`, which is never edited |
+| Retired material and backups of everything deleted elsewhere | `archive/`, indexed in [archive/README.md](archive/README.md). No work is contributed to it |
 
 Within a book's folder:
 
