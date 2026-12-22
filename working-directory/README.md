@@ -36,6 +36,8 @@ Within a book's folder:
 
 The laptop holds two working folders and no others: `holy-bible-matrix-content` for text and content, which includes everything in this folder, and `holy-bible-matrix-site` for website features and their preview. Never create another folder, worktree or copy of the repository or the website there, for any purpose. See [Two working folders](../README.md#two-working-folders).
 
+Temporary files go only into `.scratch/` in `holy-bible-matrix-site`, which Git ignores. Any agent may empty it at any time, and every agent deletes it before finishing. An agent removes what it created and no longer needs, and never asks the project director whether to delete it. The [repository layout](../README.md#repository-layout) lists every item that may exist at the top level; nothing else may be added there.
+
 Before writing, run `git branch --show-current` and confirm that the branch is the right one. The full scheme is in the [repository README](../README.md#branches).
 
 ## Origin of the files

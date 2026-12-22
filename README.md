@@ -23,10 +23,31 @@ The site opens on the reading view.
 
 ## Repository layout
 
-- The repository root holds the website: the pages, scripts, `data/` and `fonts/`.
-- `working-directory/` holds the log of all work: the analysts' notes for every book, sources, research, instructions and archive. It is visible in the repository but never appears in the website. Its [README](working-directory/README.md) states where each kind of note is written.
-- `tools/` holds the scripts that produce the data.
-- `report-setup/` holds the script that turns reader reports into GitHub issues, with its [setup instructions](report-setup/README.md). It is not part of the website.
+The table lists every item that may exist at the top level. Anything else there is a mistake and is removed by whoever finds it. A new top-level item is added only together with its row in this table.
+
+| Item | Purpose |
+|---|---|
+| `read.html`, `index.html`, `graph.html`, `formulas.html`, `words.html`, `words2.html`, `kinds.html`, `idioms.html` | The pages of the website, described under "Opening and hosting" |
+| `site.js`, `links.js`, `graph_p2.js`, `p2ui.js`, `offline.js`, `report.js`, `report-config.js` | The scripts of the website, described under "How it is built" |
+| `data/`, `fonts/` | The data files and fonts of the website |
+| `working-directory/` | The log of all work: the analysts' notes for every book, sources, research, instructions and archive. It is visible in the repository but never appears in the website. Its [README](working-directory/README.md) states where each kind of note is written. |
+| `tools/` | The scripts that produce the data |
+| `report-setup/` | The script that turns reader reports into GitHub issues, with its [setup instructions](report-setup/README.md). It is not part of the website. |
+| `README.md` | This document |
+| `.github/` | The workflow that publishes the website and its releases |
+| `.nojekyll` | Tells GitHub Pages to publish the files exactly as they are |
+| `.gitignore` | Keeps `.scratch/` out of the repository |
+| `.git` | Git's own records; never edited by hand |
+| `.scratch/` | Temporary files; exists only while an agent is using it |
+
+### Temporary files
+
+All temporary files go into `.scratch/` in `holy-bible-matrix-site`, and nowhere else on the laptop. Git ignores that folder.
+
+- Nothing in `.scratch/` is worth keeping. Any agent may empty it at any time without asking.
+- Every agent deletes `.scratch/` before finishing its work.
+- An agent removes whatever it created and no longer needs. It never asks the project director whether to delete it.
+- A preview is never a copy. It is the branch itself, checked out in `holy-bible-matrix-site`.
 
 ## Branches
 
