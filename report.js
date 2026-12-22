@@ -31,7 +31,7 @@
 #rpx{max-height:190px;overflow:auto;padding:8px 12px;border:1px solid var(--rule,var(--line,#ccc));border-radius:4px;font:16px/1.55 'Source Serif 4',Georgia,serif;user-select:text;cursor:text}
 #rpx p{margin:0 0 6px}#rpx .o{font-family:'Source Serif 4','Noto Serif','Noto Serif Hebrew',serif}
 #rpx i{font:600 11px 'Source Sans 3',sans-serif;color:var(--mute,#5d626b);user-select:none;margin-inline-end:4px}
-#rpq{display:flex;gap:10px;align-items:baseline;margin-top:6px}#rpq span{flex:1;min-width:0;overflow-wrap:anywhere;max-height:90px;overflow:auto}
+#rpd [hidden]{display:none!important}#rpq{display:flex;gap:10px;align-items:baseline;margin-top:6px}#rpq span{flex:1;min-width:0;overflow-wrap:anywhere;max-height:90px;overflow:auto}
 #rpd .rpn{margin-top:14px;color:var(--mute,#5d626b);font-size:14px}
 #rpd .rpe{color:var(--flag,#9b2c2c);font-weight:600}
 #rpd .rpb{display:flex;justify-content:flex-end;gap:8px;margin-top:14px}
