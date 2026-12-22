@@ -1,0 +1,32 @@
+#!/usr/bin/env python3
+"""Pack a matrix data build into this site's data folder.
+
+Usage: python3 tools/build.py BUILD_DIR
+
+BUILD_DIR holds data/**/*.json (the output of the data tools). Each file
+data/X.json becomes data/X.js, which stores the JSON text in window.__D;
+offline.js answers the pages' requests for data/X.json from it, so the site
+reads only its own files and needs no server. The pages themselves are edited
+in this repository and are not touched.
+"""
+import json, os, shutil, sys
+
+src = os.path.realpath(sys.argv[1])
+out = os.path.realpath(os.path.join(os.path.dirname(__file__), '..'))
+ddir = os.path.join(out, 'data')
+if os.path.isdir(ddir):
+    shutil.rmtree(ddir)
+n = 0
+for root, _, files in os.walk(os.path.join(src, 'data')):
+    for f in files:
+        if not f.endswith('.json'):
+            continue
+        rel = os.path.relpath(os.path.join(root, f), src).replace(os.sep, '/')
+        text = open(os.path.join(root, f), encoding='utf-8').read()
+        json.loads(text)  # validate
+        dst = os.path.join(out, rel[:-5] + '.js')
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        with open(dst, 'w', encoding='utf-8') as o:
+            o.write('window.__D[%s]=%s;\n' % (json.dumps(rel), json.dumps(text, ensure_ascii=False)))
+        n += 1
+print('packed', n, 'data files into', ddir)

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="fonts/fonts.css">
+<script src="offline.js"></script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Holy Bible matrix: reading by unit</title>
+<meta name="claude:search" content="A reading view of a whole-Bible research matrix: move through Scripture by testament, collection, book, chapter, section and passage with a to-scale bar, read the original Hebrew or Greek and the English with speaker colouring, and select any word to list its other occurrences, root and recorded senses.">
+
+<style>
+:root{--ink:#16181d;--mute:#5d626b;--acc:#2b3a67;--line:#dcdde0;--shade:#f1f2f6;
+--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--s7:#1e3f99;--s8:#ec4647;--s9:#9b1b30;--s10:#4a9cf0;--s11:#a04fd8;--s12:#4c1d80}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 'Source Serif 4',Georgia,serif}
+a{color:var(--acc)}button{font-family:'Source Sans 3',system-ui,sans-serif}
+button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.sans{font-family:'Source Sans 3',system-ui,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 24px;border-bottom:1px solid var(--line)}
+header h1{margin:0;font-size:22px;font-weight:600}
+.btn{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid var(--acc);border-radius:4px;color:var(--acc);background:#fff;text-decoration:none;font:600 14px 'Source Sans 3',sans-serif;cursor:pointer}
+.btn:hover{background:#e4e8f4}
+.wrap{display:flex;gap:24px;padding:0 24px 40px;align-items:flex-start}
+article{flex:1;min-width:0;max-width:1200px}
+aside{width:400px;flex:none;position:sticky;top:0;max-height:100vh;overflow:auto;border-left:1px solid var(--line);padding:16px 0 16px 20px;font-family:'Source Sans 3',sans-serif;font-size:15px}
+.zoom{position:sticky;top:0;background:#fff;z-index:2;padding:12px 0 10px;border-bottom:1px solid var(--line)}
+.zrow{display:flex;gap:8px;align-items:stretch}
+.arrow{border:0;border-radius:4px;background:#dfe3ee;color:var(--acc);font:600 26px/1 'Source Sans 3',sans-serif;cursor:pointer;width:40px;min-height:40px}
+.arrow:hover{background:#c5cce2}.arrow[disabled]{background:#eceef2;color:#b9bdc6;cursor:default}
+.up{min-height:34px;padding:0 12px;border:1px solid var(--acc);background:#fff;color:var(--acc);border-radius:4px;cursor:pointer;font-weight:600;font-size:14px}
+.up[disabled]{border-color:#d5d8df;color:#b9bdc6;cursor:default}
+.trail{font:13px 'Source Sans 3',sans-serif;color:var(--mute);margin:0 0 6px}
+.crumb{border:0;background:none;padding:2px;color:var(--acc);cursor:pointer;font:13px 'Source Sans 3',sans-serif}.crumb:hover{text-decoration:underline}
+.bar{display:flex;gap:2px;flex:1;min-width:0}
+.tick{border:0;margin:0;padding:0 2px;min-height:40px;min-width:4px;background:#d5daea;color:var(--acc);cursor:pointer;font:600 12px 'Source Sans 3',sans-serif;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.tick:hover{background:#b3bcd8}
+.trow{display:grid;grid-template-columns:130px minmax(0,1fr);gap:8px;align-items:center;margin-top:3px}.trow>span{font:600 12px 'Source Sans 3',sans-serif;color:var(--mute)}.trow .bar .tick{min-height:30px}.tick.on{background:var(--acc);color:#fff}
+.kh{font:600 12px 'Source Sans 3',sans-serif;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;margin:8px 0 4px}
+h2{margin:18px 0 2px;font-size:30px;line-height:1.15;font-weight:600}
+.sub{font:14px 'Source Sans 3',sans-serif;color:var(--mute)}
+.tag{display:inline-block;font:600 12px 'Source Sans 3',sans-serif;border:1px solid #c9cfdf;border-radius:3px;padding:0 6px;margin-right:6px;color:var(--acc)}
+.tag.p1{border-color:#b0612a;color:#8a4a1c}
+.chip{min-height:32px;padding:0 10px;border:1px solid #c9cfdf;background:#fff;color:var(--acc);border-radius:4px;cursor:pointer;font-weight:600;font-size:14px;margin:2px 6px 2px 0}
+.chip:hover{background:#e4e8f4}.chip.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.xw{background:var(--shade);border-radius:6px;padding:12px 16px;margin:14px 0;max-height:360px;overflow:auto}
+.he{font-family:'Frank Ruhl Libre',serif;font-size:21px;line-height:1.8;direction:rtl;text-align:right}
+.gr{font-family:'GFS Didot',serif;font-size:20px;line-height:1.7}
+.w{font:inherit;color:inherit;background:none;border:0;padding:0 1px;margin:0;cursor:pointer;border-radius:3px}
+.w:hover{background:#e4e8f4}.w.on{background:var(--acc);color:#fff}
+.vn{font:600 11px 'Source Sans 3',sans-serif;color:var(--mute);vertical-align:super;padding:0 3px}
+.syn{font-size:19px;line-height:1.55;margin:12px 0}
+.ft{margin-top:14px}.ft h3{font:600 14px 'Source Sans 3',sans-serif;color:var(--mute);margin:0 0 4px}
+.pm{display:flex;gap:10px;align-items:baseline;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:none;padding:10px 0 4px;cursor:pointer;color:var(--mute);font-size:13px}
+.pm:hover b{text-decoration:underline}
+.vl{margin:2px 0}#main.tv .ft{border-top:0;margin-top:6px}#main.tv .vl{font-size:1.08em;line-height:1.6;padding:10px 14px;margin:0 0 8px;border:1px solid var(--line);border-radius:8px;background:#fff}#main.tv .vl:hover{background:#f7f8fb}#main.tv .pm{margin:14px 0 6px}.ctg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:6px 0 10px}.ctg.cn{grid-template-columns:repeat(auto-fill,minmax(64px,1fr))}.ctl{display:flex;flex-direction:column;gap:7px;align-items:stretch;text-align:center;border:1px solid var(--line);border-radius:8px;background:#fff;padding:12px 10px;cursor:pointer;font:600 16px 'Source Sans 3',sans-serif;color:var(--acc)}.ctl:hover{background:#f3f4f7}.ctl i{display:block;height:5px;border-radius:2px;background-color:#eef0f4}details.grp{border:1px solid var(--line);border-radius:10px;margin:0 0 8px;background:#fff;scroll-margin-top:110px}details.grp>summary{list-style:none;display:flex;align-items:center;gap:10px;padding:14px 16px;cursor:pointer;font:600 18px 'Source Serif 4',Georgia,serif;color:var(--ink)}details.grp>summary::-webkit-details-marker{display:none}details.grp>summary em{margin-left:auto;white-space:nowrap;font:14px 'Source Sans 3',sans-serif;font-style:normal;color:var(--mute)}details.grp>summary::after{content:'›';font:600 22px/1 'Source Sans 3',sans-serif;color:var(--acc);transition:transform .2s}details.grp[open]>summary::after{transform:rotate(90deg)}details.grp>.ctg{padding:0 12px 6px}#main.lkm:has(details.grp[open]){padding-bottom:80vh!important}#sumtoast{position:fixed;left:50%;top:64px;transform:translate(-50%,-8px);background:#2b3a67;color:#fff;font:600 14px 'Source Sans 3',sans-serif;padding:8px 14px;border-radius:18px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:80}#sumtoast.on{opacity:1;transform:translate(-50%,0)}#main.tv .vl [data-eng]{cursor:inherit}.vl.go{cursor:pointer;border-radius:4px;padding:0 4px}.vl.go:hover{background:#f3f4f7}
+dl{display:grid;grid-template-columns:170px minmax(0,1fr);gap:6px 14px;font-size:15px;margin:16px 0}
+dt{font:600 14px 'Source Sans 3',sans-serif;color:var(--mute)}dd{margin:0}
+.kid{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:none;padding:8px 2px;cursor:pointer;font:15px/1.5 'Source Serif 4',serif;color:var(--ink)}
+.kid:hover{background:#f3f4f7}.kid b{font-family:'Source Sans 3',sans-serif;color:var(--acc)}
+.tabs{display:flex;gap:6px;margin:10px 0}
+.brow{display:grid;grid-template-columns:120px 1fr 44px;gap:8px;align-items:center;width:100%;border:0;background:none;padding:3px 0;cursor:pointer;text-align:left;font:14px 'Source Sans 3',sans-serif}
+.brow:hover{background:#f3f4f7}.brow i{display:block;height:10px;background:#9aa6c9;border-radius:2px}
+.occ{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #eceef2;background:none;padding:5px 0;cursor:pointer}
+.occ:hover{background:#f3f4f7}
+.note{color:var(--mute);font-size:14px}
+.lkbox .lk{max-height:240px;overflow:auto;border:1px solid var(--line);border-radius:6px;padding:0 8px}.occ.sel{background:#e4e8f4}.cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:12px}.cmp>div{border-top:3px solid var(--acc)}@media(max-width:800px){.cmp{grid-template-columns:minmax(0,1fr)}}.cmpt{display:none}@media(max-width:760px){.cmpt{display:flex;position:sticky;top:50px;z-index:5;background:#fff;border-bottom:1px solid var(--line);margin:0 -12px}.cmpt button{flex:1;border:0;background:none;padding:12px 6px;font:600 15px 'Source Sans 3',sans-serif;color:#5d626b;border-bottom:3px solid transparent;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cmpt button.on{color:#16181d;border-bottom-color:var(--acc)}.cmp{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:0;margin:0 -12px;scrollbar-width:none}.cmp::-webkit-scrollbar{display:none}.cmp>div{flex:0 0 100%;scroll-snap-align:start;padding:0 12px;box-sizing:border-box;border-top:0;min-width:0}}
+mark{background:#ffe58a;color:inherit;padding:0 1px}
+.pick{border:1px solid #c9cfdf;border-radius:6px;padding:8px 12px;margin:6px 0 10px;background:#fff}.il{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:6px}.ilr{direction:rtl}.ilw{display:inline-flex;flex-direction:column;align-items:center;padding:2px 4px}.ilw small{font:12px 'Source Sans 3',sans-serif;color:var(--mute);max-width:130px;text-align:center;direction:ltr}.ilw.on small{color:#fff}.w.eon{background:#e4e8f4;outline:1px solid var(--acc)}
+@media (max-width:1000px){.wrap{flex-direction:column}aside{width:auto;position:static;max-height:none;border-left:0;border-top:1px solid var(--line);padding:16px 0}}
+
+#tree{margin-top:8px}
+.zsrow{display:flex;gap:1px;height:5px;margin:0 0 3px;cursor:zoom-out;transition:height .15s}
+.zsrow:hover{height:11px}
+.zsl{border:0;padding:0;margin:0;min-width:1px;min-height:0;background:#e1e5ef;cursor:inherit;border-radius:1px}
+.zsl.on{background:var(--acc)}
+.zsrow:hover .zsl{background:#c9d0e4}.zsrow:hover .zsl.on{background:var(--acc)}
+.zbar{display:flex;gap:2px;height:30px;margin-top:6px;transition:opacity .2s}
+.zbar.zfade{opacity:.25}
+.zseg{border:0;margin:0;padding:0 3px;min-width:3px;background:rgba(43,58,103,.12);color:var(--acc);font:600 12px 'Source Sans 3',sans-serif;cursor:zoom-in;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;border-radius:2px;transition:filter .12s,transform .12s}
+.zseg:hover{filter:brightness(.88);transform:translateY(-1px)}
+.zseg.dk{color:#fff}.zseg.on{background:var(--acc)!important;color:#fff;cursor:default}
+.zbar.zin .zseg{animation:zin .34s ease both}
+@keyframes zin{from{opacity:0;transform:scaleX(.5)}to{opacity:1;transform:none}}
+.zsrow.zgrow{animation:zshr .34s ease both}@keyframes zshr{from{height:30px}to{height:5px}}
+.zbar.zup{animation:zup .34s ease both;transform-origin:50% 0}@keyframes zup{from{transform:scaleY(.18);opacity:.4}to{transform:none;opacity:1}}
+#zov{position:fixed;z-index:50;border-radius:2px;background:var(--acc);opacity:.85;pointer-events:none;transition:left .28s cubic-bezier(.3,.7,.2,1),top .28s cubic-bezier(.3,.7,.2,1),width .28s cubic-bezier(.3,.7,.2,1),height .28s cubic-bezier(.3,.7,.2,1)}
+#zoomrows .zrow{display:none!important}
+h2 .ul{font:400 13px 'Source Sans 3',sans-serif;margin-left:12px;vertical-align:middle;white-space:nowrap}h2 .ul a{color:var(--acc)}
+@media (prefers-reduced-motion:reduce){.zbar,.zseg,.zsrow{animation:none!important;transition:none!important}}
+
+.zseg{background-color:#eef0f6!important;color:var(--ink)!important;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff;box-shadow:inset 0 -3px 0 rgba(43,58,103,var(--ld,0))}
+.zseg.on{outline:2px solid var(--acc);outline-offset:-2px;background-color:#dfe4f2!important}
+.rbb{height:6px;border-radius:3px;background-color:#eef0f6;margin:6px 0 4px;max-width:760px}
+.kid b.rbn{display:block;position:relative;padding-bottom:9px}
+.rbk{position:absolute;left:0;right:0;bottom:0;height:4px;border-radius:2px;background-color:#eef0f6}
+
+#tree{margin:6px 0 0}
+.spkey{font:12px 'Source Sans 3',sans-serif;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+.spkey i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+#rdbar .arrow{width:auto;max-width:24%;padding:0 12px;font:600 15px 'Source Sans 3',sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:none;border:1px solid var(--line);color:var(--acc)}
+#rdbar .arrow:hover{background:#eef0f6}#rdbar .arrow span{font-weight:600}
+#trail{font-size:15px}#trail .crumb{font-size:15px}#trail b{color:var(--ink)}
+.kid{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:baseline;border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:6px 0;transition:background .12s,border-color .12s}
+.kid:hover{border-color:#b3bcd8}
+#main.mvdn{animation:mvdn .32s ease both}@keyframes mvdn{from{opacity:0;transform:translateY(28px) scale(.985)}to{opacity:1;transform:none}}
+#main.mvup{animation:mvup .32s ease both}@keyframes mvup{from{opacity:0;transform:translateY(-28px) scale(1.015)}to{opacity:1;transform:none}}
+#main.mvnx{animation:mvnx .3s ease both}@keyframes mvnx{from{opacity:0;transform:translateX(48px)}to{opacity:1;transform:none}}
+#main.mvpv{animation:mvpv .3s ease both}@keyframes mvpv{from{opacity:0;transform:translateX(-48px)}to{opacity:1;transform:none}}
+</style>
+<script src="site.js"></script>
+<script src="links.js"></script>
+</head>
+<body>
+<header><h1>The Holy Bible matrix: reading by unit</h1><nav style="display:flex;gap:8px"><a class="btn" href="read.html">Read by unit</a><a class="btn" id="gl" href="graph.html">Show in graph</a></nav></header>
+<div class="wrap"><article><div class="zoom"><div class="trail" id="trail"></div><div id="zoomrows"><div class="zrow"><button class="arrow" id="prev" aria-label="Previous at this level">‹</button><button class="up" id="up">← Up</button><span style="flex:1"></span><button class="arrow" id="next" aria-label="Next at this level">›</button></div><div id="tree"></div></div></div><div id="main"><p class="note">Loading the data…</p></div></article>
+<aside id="side" hidden></aside></div>
+<script>
+const NAMES0={Gen:['Genesis','genesis','Genesis'],Exod:['Exodus','exodus','Exodus'],Lev:['Leviticus','leviticus','Leviticus'],Num:['Numbers','numbers','Numbers'],Deut:['Deuteronomy','deuteronomy','Deuteronomy'],Josh:['Joshua','joshua','Joshua'],Judg:['Judges','judges','Judges'],Ruth:['Ruth','ruth','Ruth'],'1Sam':['1 Samuel','1_samuel','I_Samuel'],'2Sam':['2 Samuel','2_samuel','II_Samuel'],'1Kgs':['1 Kings','1_kings','I_Kings'],'2Kgs':['2 Kings','2_kings','II_Kings'],'1Chr':['1 Chronicles','1_chronicles','I_Chronicles'],'2Chr':['2 Chronicles','2_chronicles','II_Chronicles'],Ezra:['Ezra','ezra','Ezra'],Neh:['Nehemiah','nehemiah','Nehemiah'],Esth:['Esther','esther','Esther'],Job:['Job','job','Job'],Ps:['Psalms','psalms','Psalms'],Prov:['Proverbs','proverbs','Proverbs'],Eccl:['Ecclesiastes','ecclesiastes','Ecclesiastes'],Song:['Song of Songs','songs','Song_of_Songs'],Isa:['Isaiah','isaiah','Isaiah'],Jer:['Jeremiah','jeremiah','Jeremiah'],Lam:['Lamentations','lamentations','Lamentations'],Ezek:['Ezekiel','ezekiel','Ezekiel'],Dan:['Daniel','daniel','Daniel'],Hos:['Hosea','hosea','Hosea'],Joel:['Joel','joel','Joel'],Amos:['Amos','amos','Amos'],Obad:['Obadiah','obadiah','Obadiah'],Jonah:['Jonah','jonah','Jonah'],Mic:['Micah','micah','Micah'],Nah:['Nahum','nahum','Nahum'],Hab:['Habakkuk','habakkuk','Habakkuk'],Zeph:['Zephaniah','zephaniah','Zephaniah'],Hag:['Haggai','haggai','Haggai'],Zech:['Zechariah','zechariah','Zechariah'],Mal:['Malachi','malachi','Malachi'],
+Matt:['Matthew','matthew'],Mark:['Mark','mark'],Luke:['Luke','luke'],John:['John','john'],Acts:['Acts','acts'],Rom:['Romans','romans'],'1Cor':['1 Corinthians','1_corinthians'],'2Cor':['2 Corinthians','2_corinthians'],Gal:['Galatians','galatians'],Eph:['Ephesians','ephesians'],Phil:['Philippians','philippians'],Col:['Colossians','colossians'],'1Thess':['1 Thessalonians','1_thessalonians'],'2Thess':['2 Thessalonians','2_thessalonians'],'1Tim':['1 Timothy','1_timothy'],'2Tim':['2 Timothy','2_timothy'],Titus:['Titus','titus'],Phlm:['Philemon','philemon'],Heb:['Hebrews','hebrews'],Jas:['James','james'],'1Pet':['1 Peter','1_peter'],'2Pet':['2 Peter','2_peter'],'1John':['1 John','1_john'],'2John':['2 John','2_john'],'3John':['3 John','3_john'],Jude:['Jude','jude'],Rev:['Revelation','revelation'],
+Tob:['Tobit'],Jdt:['Judith'],EsthGk:['Esther (Greek)'],Wis:['Wisdom'],Sir:['Sirach'],Bar:['Baruch'],EpJer:['Letter of Jeremiah'],PrAzar:['Prayer of Azariah'],Sus:['Susanna'],Bel:['Bel and the Dragon'],'1Macc':['1 Maccabees'],'2Macc':['2 Maccabees'],'1Esd':['1 Esdras'],PrMan:['Prayer of Manasseh'],Ps151:['Psalm 151'],'3Macc':['3 Maccabees'],'4Macc':['4 Maccabees'],'2Esd':['2 Esdras'],'1En':['1 Enoch'],Jub:['Jubilees']};
+const $=id=>document.getElementById(id);const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const J=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u+': '+r.status);return r.json()});
+const SPC={god:'--s9',jesus:'--s8',prophet:'--s3',apostle:'--s4',human:'--s10',collective:'--s7',other_being:'--s11',collective_spirit:'--s12'};
+const TESTS=[['ot','Hebrew Scriptures (Old Testament)',['torah','fp','lp','wr']],['nt','New Testament',['gos','paul','oth','rev']],['ap','Apocrypha and Pseudepigrapha',['apoc','pseud']]];
+const GRPB={gos:['Matt','Mark','Luke','John','Acts'],paul:['Rom','1Cor','2Cor','Gal','Eph','Phil','Col','1Thess','2Thess','1Tim','2Tim','Titus','Phlm'],oth:['Heb','Jas','1Pet','2Pet','1John','2John','3John','Jude'],rev:['Rev'],apoc:['Tob','Jdt','EsthGk','Wis','Sir','Bar','EpJer','PrAzar','Sus','Bel','1Macc','2Macc','1Esd','PrMan','Ps151','3Macc','4Macc','2Esd'],pseud:['1En','Jub']};const GNAME={gos:'Gospels and Acts',paul:'Letters of Paul',oth:'Hebrews and the general letters',rev:'Revelation',apoc:'Apocrypha',pseud:'Pseudepigrapha'};const GB=k=>GRPB[k]||IX.corpora.find(c=>c.key===k).books;const GK=b=>Object.keys(GRPB).find(k=>GRPB[k].includes(b))||CORP[b];const GLINK=u=>{const bs=u.t==='corp'?GB(u.k):u.t==='test'?TESTS.find(t=>t[0]===u.k)[2].flatMap(GB):null;return bs?'graph.html#g-'+encodeURIComponent(title(u))+'~'+bs.join(','):'graph.html'};;
+let IX,SYN={},BOOKS={},NAMES={},ORDER=[],CORP={},CNAME={},CLOADED={},BK={},LEX={},TERMS=null,cur=null,HIST=[],WSTACK=[],wtab='word',ENGONLY={'1En':1,'Jub':1,'2Esd':1};
+const lang=b=>CORP[b]==='nt'?'nt':CORP[b]==='dc'?'dc':'he';
+const cvk=s=>{const m=String(s).match(/^(\d+)\.(\d+)/);return m?m[1]+'.'+m[2]:null};
+function parseRange(r){r=String(r||'').replace(/–/g,'-').replace(/[A-Za-z0-9]+\.(?=\d+\.\d+)/g,m=>/^\d/.test(m)?m:'');const[a,b]=r.split('-').map(x=>x&&x.trim());const s=cvk(a);if(!s)return null;let e=s;if(b){e=cvk(b)||(/^\d+$/.test(b)?s.split('.')[0]+'.'+b:s)}return[s,e]}
+async function loadCorp(k){if(CLOADED[k])return;const es=await J(`data/${k}.json`);for(const e of es){(BK[e.book]=BK[e.book]||{es:[]}).es.push(e)}CLOADED[k]=1}
+async function loadBook(b){await loadCorp(CORP[b]);const o=BK[b]=BK[b]||{es:[]};if(o.T)return o;
+ const[T,S,Wd]=await Promise.all([J(`data/text/${b}.json`).catch(()=>({})),J(`data/speech/${b}.json`).catch(()=>({})),J(`data/w/${b}.json`).catch(()=>({}))]);
+ o.T=T;o.S=S;o.W=Wd;o.keys=Object.keys(T);o.ki={};o.keys.forEach((k,i)=>o.ki[k]=i);
+ const pos=k=>{if(k in o.ki)return o.ki[k];const[c,v]=k.split('.').map(Number);let best=-1;o.keys.forEach((x,i)=>{const[a,b2]=x.split('.').map(Number);if(a<c||(a===c&&b2<=v))best=i});return best};o.pos=pos;
+ for(const e of o.es){e._s=pos(cvk(e.ref.split('.').slice(1).join('.')));e._e=e.end?pos(cvk(e.end.split('.').slice(1).join('.'))):e._s;if(e._e<e._s)e._e=e._s}
+ o.es.sort((a,b)=>a._s-b._s||a._e-b._e);
+ o.secs=((SYN[b]||{}).sections||[]).map(s=>{const r=parseRange(s.range);return r?Object.assign({},s,{_s:pos(r[0]),_e:pos(r[1])}):null}).filter(Boolean);
+ o.secs.forEach(s=>{s.depth=0;let p=s;while(p&&p.parent){p=o.secs.find(x=>x.id===p.parent);s.depth++}});
+ o.ch={};o.keys.forEach((k,i)=>{const c=k.split('.')[0];(o.ch[c]=o.ch[c]||[i,i])[1]=i});return o}
+const bname=b=>NAMES[b]||b;const lbl=(b,o,s,e)=>{const a=o.keys[s]||'',z=o.keys[e]||'';const[c1,v1]=a.split('.'),[c2,v2]=z.split('.');return `${bname(b)} ${c1}:${v1}`+(a===z?'':(c1===c2?`–${v2}`:`–${c2}:${v2}`))};
+// units
+const U={all:()=>({t:'all',h:'all'}),test:k=>({t:'test',k,h:'T:'+k}),corp:k=>({t:'corp',k,h:'C:'+k}),book:b=>({t:'book',b,h:'B:'+b}),ch:(b,c)=>({t:'ch',b,c:String(c),h:`H:${b}.${c}`}),sec:(b,id)=>({t:'sec',b,id,h:'S:'+id}),pas:(b,id)=>({t:'pas',b,id,h:'P:'+id})};
+function fromHash(h){h=decodeURIComponent(h||'');let m;if(m=h.match(/^X:(.+?)\|(.+)$/))return{t:'cmp',a:m[1],b:m[2],h};if(m=h.match(/^T:(.+)/))return U.test(m[1]);if(m=h.match(/^C:(.+)/))return U.corp(m[1]);if(m=h.match(/^B:(.+)/))return U.book(m[1]);if(m=h.match(/^H:(.+)\.(\d+)$/))return U.ch(m[1],m[2]);if(m=h.match(/^S:((.+?)\.S.+)$/))return U.sec(m[2],m[1]);if(m=h.match(/^P:((.+?)\.\d.*)$/))return U.pas(m[2],m[1]);if(m=h.match(/^e-(.+)$/)){const id=m[1].replace(/-/g,'.');return U.pas(id.split('.')[0],id)}return U.all()}
+const span=(u,o)=>u.t==='ch'?o.ch[u.c]:u.t==='sec'?(s=>[s._s,s._e])(o.secs.find(x=>x.id===u.id)):u.t==='pas'?(e=>[e._s,e._e])(o.es.find(x=>x.id===u.id)):[0,o.keys.length-1];
+function title(u,o){if(u.t==='all')return 'All of Scripture';if(u.t==='test')return TESTS.find(t=>t[0]===u.k)[1];if(u.t==='corp')return GNAME[u.k]||CNAME[u.k];if(u.t==='book')return bname(u.b);if(u.t==='ch')return `${bname(u.b)} ${u.c}`;const[s,e]=span(u,o);return lbl(u.b,o,s,e)}
+function testOf(k){return TESTS.find(t=>t[2].includes(k))[0]}
+function parent(u,o){if(u.t==='all')return null;if(u.t==='test')return U.all();if(u.t==='corp')return U.test(testOf(u.k));if(u.t==='book')return U.corp(GK(u.b));if(u.t==='ch')return U.book(u.b);
+ const[s,e]=span(u,o);const own=u.t==='sec'?o.secs.find(x=>x.id===u.id):null;
+ if(own&&own.parent)return U.sec(u.b,own.parent);
+ if(u.t==='pas'){const c=o.secs.filter(x=>x._s<=s&&x._e>=e).sort((a,b)=>(a._e-a._s)-(b._e-b._s));if(c.length)return U.sec(u.b,c[0].id)}
+ return U.ch(u.b,o.keys[s].split('.')[0])}
+function kids(u,o){if(u.t==='all')return TESTS.map(t=>U.test(t[0]));if(u.t==='test')return TESTS.find(t=>t[0]===u.k)[2].map(U.corp);if(u.t==='corp')return GB(u.k).map(U.book);
+ if(u.t==='book')return Object.keys(o.ch).map(c=>U.ch(u.b,c));if(u.t==='pas')return[];
+ const[s,e]=span(u,o);let secs;
+ if(u.t==='ch')secs=o.secs.filter(x=>!x.parent&&x._s<=e&&x._e>=s);else secs=o.secs.filter(x=>x.parent===u.id);
+ const out=secs.map(x=>U.sec(u.b,x.id));const cov=(i)=>secs.some(x=>x._s<=i&&x._e>=i);
+ for(const p of o.es)if(p._s<=e&&p._e>=s&&!(cov(p._s)&&cov(p._e)))out.push(U.pas(u.b,p.id));
+ return out.sort((a,b)=>span(a,o)[0]-span(b,o)[0])}
+// to-scale weights
+function weight(u,o){if(u.t==='test')return TESTS.find(t=>t[0]===u.k)[2].reduce((a,k)=>a+weight(U.corp(k)),0);if(u.t==='corp')return GB(u.k).reduce((a,b)=>a+(IX.chapters[b]||1),0);if(u.t==='book')return IX.chapters[u.b]||1;const[s,e]=span(u,o);return e-s+1}
+function short(u,o){if(u.t==='test')return TESTS.find(t=>t[0]===u.k)[1];if(u.t==='corp')return GNAME[u.k]||CNAME[u.k];if(u.t==='book')return u.b;if(u.t==='ch')return u.c;const[s,e]=span(u,o);const a=o.keys[s],z=o.keys[e];return a===z?a.replace('.',':'):a.replace('.',':')+'–'+(a.split('.')[0]===z.split('.')[0]?z.split('.')[1]:z.replace('.',':'))}
+function synopsis(u,o){const S=SYN[u.b]||{};if(u.t==='book')return S.book||BOOKS[u.b]&&'';if(u.t==='ch')return (S.chapters||{})[u.c];if(u.t==='sec')return (o.secs.find(x=>x.id===u.id)||{}).synopsis;if(u.t==='pas'){const e=o.es.find(x=>x.id===u.id);return e.p2&&e.p2.synopsis||e.claim}return ''}
+// level siblings across parent boundaries
+async function step(d){const n=await nb(cur,d);if(n){window.__sd=d;go(n)}}
+async function nb(u,d){if(u.t==='all')return null;let L,i;
+ if(u.t==='test'){L=TESTS.map(t=>U.test(t[0]))}else if(u.t==='corp'){L=IX.corpora.map(c=>U.corp(c.key))}else if(u.t==='book'){L=ORDER.map(U.book)}
+ if(L){i=L.findIndex(x=>x.h===u.h);return L[i+d]||null}
+ const o=await loadBook(u.b);let own;
+ if(u.t==='ch')L=Object.keys(o.ch).map(c=>U.ch(u.b,c));else if(u.t==='pas')L=o.es.map(p=>U.pas(u.b,p.id));else{own=o.secs.find(x=>x.id===u.id);L=o.secs.filter(x=>x.depth===own.depth).sort((a,b)=>a._s-b._s).map(x=>U.sec(u.b,x.id))}
+ i=L.findIndex(x=>x.h===u.h);if(L[i+d])return L[i+d];
+ let bi=ORDER.indexOf(u.b)+d;while(ORDER[bi]){const b=ORDER[bi],p=await loadBook(b);let M;
+  if(u.t==='ch')M=Object.keys(p.ch).map(c=>U.ch(b,c));else if(u.t==='pas')M=p.es.map(x=>U.pas(b,x.id));else M=p.secs.filter(x=>x.depth===own.depth).sort((a,c)=>a._s-c._s).map(x=>U.sec(b,x.id));
+  if(M.length)return d>0?M[0]:M[M.length-1];bi+=d}return null}
+function GHREF(u){if(u.t==='pas')return 'graph.html#e-'+u.id.replace(/\./g,'-');if(u.t==='ch')return 'graph.html#c-'+u.b+'-'+u.c;if(u.t==='sec'){const o=BK[u.b],[a,z]=span(u,o);const f=k=>{const[c,v]=k.split('.');return c+'.'+(parseInt(v)||0)};return 'graph.html#r-'+u.b+'-'+f(o.keys[a])+'-'+f(o.keys[z])}if(u.t==='book')return 'graph.html#b-'+u.b;return GLINK(u)}
+function go(u){location.hash=u.h}
+// rendering
+function wordsHTML(b,o,k){const ws=o.W[k];const cls=lang(b)==='he'?'he':'gr';if(!ws)return `<span class="${ENGONLY[b]?'':cls}">${esc((o.T[k]||[])[0]||'')}</span>`;return ws.map((w,i)=>`<button class="w" data-b="${b}" data-v="${k}" data-i="${i}">${esc(w[0])}</button>`).join(' ')}
+function engHTML(b,o,k){const t=((o.T[k]||[])[1])||'';const sp=o.S[k]||[];const col=new Array(t.length).fill(null);for(const[s,e,ty]of sp)for(let i=s;i<e&&i<t.length;i++)col[i]=ty;
+ let out='',i=0;const re=/([A-Za-zÀ-ɏ'’]+)([^\sA-Za-zÀ-ɏ'’]*)|[^A-Za-zÀ-ɏ'’]+/g;let m;while(m=re.exec(t)){const c=col[m.index],st=c&&SPC[c]?` style="color:var(${SPC[c]})"`:'';
+ if(m[1]&&o.W[k]){const pc=m[2]?`<span${st}>${esc(m[2])}</span>`:'';const bt=`<button class="w" data-eng="${b}|${k}"${st}>${esc(m[1])}</button>`;out+=pc?`<span style="white-space:nowrap">${bt}${pc}</span>`:bt}else out+=`<span${st}>${esc(m[0])}</span>`}return out}
+async function render(){const u=cur;if(u.t==='cmp')return renderCmp(u);$('zoomrows').hidden=false;let o=null;if(u.b){o=await loadBook(u.b);if(u.t==='pas'&&!o.es.find(x=>x.id===u.id)){$('main').innerHTML='<p class="note">This passage is not in the current edition.</p>';return}}
+ if(u.t==='sec'&&!o.secs.find(x=>x.id===u.id)){$('main').innerHTML='<p class="note">This section is not in the current edition.</p>';return}
+ // trail
+ const tr=[];let p=parent(u,o);while(p){tr.unshift(p);p=parent(p,p.b?await loadBook(p.b):null)}
+ $('trail').innerHTML=tr.map(x=>`<button class="crumb" data-h="${esc(x.h)}">${esc(title(x,x.b?BK[x.b]:null))}</button>`).join(' › ')+(tr.length?' › ':'')+`<b>${esc(title(u,o))}</b>`;$('trail').scrollLeft=1e6;
+ $('up').disabled=!tr.length;$('up').dataset.h=tr.length?tr[tr.length-1].h:'';$('up').textContent='← '+(tr.length?title(tr[tr.length-1],tr[tr.length-1].b?BK[tr[tr.length-1].b]:null):'Up');
+ $('prev').disabled=$('next').disabled=u.t==='all';
+ const K=kids(u,o);const W=K.map(k=>weight(k,o)),tot=W.reduce((a,b)=>a+b,0)||1;
+ const chain=[...tr,u];const rng0=['ch','sec','pas'].includes(u.t)?span(u,o):null;const NAMEL={all:'Testaments',test:'Collections',corp:'Books',book:'Chapters',ch:'Sections',sec:'Sections and passages'};
+ const row=(lab,L,on,lo,par)=>{const cl=par&&['ch','sec'].includes(par.t)?span(par,lo):null;const ws=L.map(k=>{if(cl&&k.b){const[a,z]=span(k,lo);return Math.max(1,Math.min(z,cl[1])-Math.max(a,cl[0])+1)}return weight(k,lo)}),t=ws.reduce((a,b)=>a+b,0)||1;return `<div class="trow"><span>${esc(lab)}</span><div class="bar">${L.map((k,i)=>`<button class="tick${k.h===on?' on':''}" data-h="${esc(k.h)}" title="${esc(title(k,lo))}" style="flex:${ws[i]/t*1000} 1 0">${esc(short(k,lo))}</button>`).join('')}</div></div>`};
+ const LV={all:'Scripture',test:'Testament',corp:'Collection',book:'Book',ch:'Chapter',sec:'Section',pas:'Passage'};
+ $('tree').innerHTML=['corp','book','ch'].includes(u.t)?SPKEY:'';
+ nbLabels(u);
+ $('gl').href=GHREF(u);
+ let h=`<h2>${esc(title(u,o))}</h2>`;if(u.t==='book'||u.t==='ch')h+=`<div class="rbb" title="Who speaks in ${esc(title(u,o))}${esc(spkTitle(spkOf(u)))}" style="background-image:${ribbon(spkOf(u))}"></div>`;
+ const e=u.t==='pas'?o.es.find(x=>x.id===u.id):null;
+ if(u.t==='pas')h+=`<div class="sub">${e.p1only?'<span class="tag p1">Pass 1 (not yet revised)</span>':'<span class="tag">Pass 2</span>'}Passage ${esc(e.id)}</div>`;
+ else if(u.t==='sec'){const s=o.secs.find(x=>x.id===u.id);h+=`<div class="sub"><span class="tag">Pass 2</span>Section ${esc(s.id)}, ${esc(s.range)}</div>`}
+ else if(u.b&&!SYN[u.b]&&!TV)h+=`<div class="sub"><span class="tag p1">Pass 1 (not yet revised)</span></div>`;
+ const rng=['ch','sec','pas'].includes(u.t)?span(u,o):null;const TV=u.t==='ch';$('main').classList.toggle('tv',TV);
+ if(rng&&!TV){let ow='';for(let i=rng[0];i<=rng[1];i++){const k=o.keys[i];ow+=`<span class="vn">${esc(k.replace('.',':'))}</span>${wordsHTML(u.b,o,k)} `}
+  h+=`<div class="xw"><div class="${ENGONLY[u.b]?'':lang(u.b)==='he'?'he':'gr'}">${ow}</div>${e&&e.gloss&&e.gloss!==e.heb?`<div class="sans" style="font:600 13px 'Source Sans 3',sans-serif;color:var(--mute);margin-top:8px">Word-for-word literal translation</div><p style="margin:2px 0 0;font-style:italic">${esc(e.gloss)}</p>`:''}</div>`}
+ const SM=window.lkSum();const sy=u.b&&(!TV||SM)&&(SM||u.t==='sec'||u.t==='pas')?synopsis(u,o):'';if(TV&&!sy){}else if(!SM&&!['sec','pas'].includes(u.t)){}else if(sy)h+=`<p class="syn">${esc(sy)}</p>`;else if(u.b&&u.t!=='pas')h+=`<p class="note">No synopsis is held for this unit yet.</p>`;
+ if(u.t==='book'&&SM){const S=SYN[u.b]||{};if(S.bookInWhole)h+=`<dl><dt>Within the whole of Scripture</dt><dd>${esc(S.bookInWhole)}</dd></dl>`}
+ if(rng){h+=`<div class="ft">`+(TV?'':`<h3>Full text (${esc(lang(u.b)==='nt'?'American Standard Version 1901':CORP[u.b]==='dc'?'English as in the matrix':'JPS Tanakh 1917')})</h3>`);
+  const marks={};for(const p of o.es)if(p._s>=rng[0]&&p._s<=rng[1])(marks[p._s]=marks[p._s]||[]).push(p);
+  for(let i=rng[0];i<=rng[1];i++){if(u.t!=='pas'&&(!TV||SM)&&marks[i])for(const p of marks[i])h+=`<button class="pm" data-h="P:${esc(p.id)}"><b>${esc(lbl(u.b,o,p._s,p._e))}</b><span>${esc(p.p2&&p.p2.synopsis||p.claim)}</span></button>`;
+   const k=o.keys[i];const pv=o.es.find(x=>x._s<=i&&x._e>=i);h+=`<div class="vl go" data-k="${k}" data-mx="${esc((pv||{id:''}).id)}" title="Select the verse to open its passage in the matrix; select a word to study it"><a class="vn" title="Open this passage in the matrix" href="index.html#e-${esc((pv||{id:''}).id.replace(/\./g,'-'))}">${esc(k.replace('.',':'))}</a>${engHTML(u.b,o,k)}</div>`}h+='</div>'}
+ if(e){const P=e.p2||{},I=P.intent||{};const IL={withinPassage:'Within the passage',towardFirstAudience:'Toward the first audience',withinWhole:'Within the whole of Scripture',statement:'Intent'};
+  const inn=o.secs.filter(x=>x._s<=e._s&&x._e>=e._e).sort((a,b)=>a.depth-b.depth);
+  h+=`<dl><dt>Claim</dt><dd>${esc(e.claim)}</dd>${Object.keys(I).filter(k=>I[k]).map(k=>`<dt>Intent: ${esc((IL[k]||k).toLowerCase())}</dt><dd>${esc(I[k])}</dd>`).join('')}
+  <dt>Contained in</dt><dd>${[U.book(u.b),U.ch(u.b,o.keys[e._s].split('.')[0]),...inn.map(x=>U.sec(u.b,x.id))].map(x=>`<button class="chip" data-h="${esc(x.h)}">${esc(x.t==='sec'?x.id+' · '+title(x,o):title(x,o))}</button>`).join('')}</dd>
+  ${P.change&&P.change!=='unchanged'?`<dt>Boundary in Pass 2</dt><dd>${esc(P.change)}${P.from&&P.from.length?' of '+esc(P.from.join(', ')):''}. ${esc(P.changeReason||'')}</dd>`:''}
+  ${(P.uncertainty||[]).length?`<dt>Uncertainty</dt><dd>${P.uncertainty.map(x=>typeof x==='string'?esc(x):`${esc(x.doubt)} <span class="note">(${esc(x.outcome||'')})</span>`).join('<br>')}</dd>`:''}
+  ${(P.observations||[]).length?`<dt>Observations</dt><dd>${P.observations.map(esc).join('<br>')}</dd>`:''}
+  ${(e.keyTerms||[]).length?`<dt>Key terms</dt><dd>${e.keyTerms.map(k=>`<span class="${lang(u.b)==='he'?'he':'gr'}" style="font-size:18px;direction:ltr">${esc(k.lemma)}</span> “${esc(k.gloss)}”`).join('; ')}</dd>`:''}
+  </dl><p><a class="btn" href="index.html#e-${esc(e.id.replace(/\./g,'-'))}">Open the full record in the matrix</a></p>${linksHTML(e,null)}`}
+ if(u.t==='sec'){const s=o.secs.find(x=>x.id===u.id);const I=s.intent||{};const st=((SYN[u.b]||{}).structures||[]).filter(x=>(x.passages||[]).some(id=>{const p=o.es.find(q=>q.id===id);return p&&p._s>=s._s&&p._e<=s._e}));
+  h+=`<dl>${Object.keys(I).filter(k=>I[k]).map(k=>`<dt>Intent: ${esc(k.replace(/([A-Z])/g,' $1').toLowerCase())}</dt><dd>${esc(I[k])}</dd>`).join('')}${st.length?`<dt>Literary structures</dt><dd>${st.map(x=>`<b>${esc(x.kind)}</b> (${esc(x.status||'')}): ${esc(x.note)}`).join('<br>')}</dd>`:''}</dl>`}
+ if(!TV&&!SM&&['all','test','corp','book'].includes(u.t))h+=compactParts(u,o,K);
+ else if(!TV&&(K.length&&u.t!=='book'||u.t==='book')){h+=`<div class="kh" style="margin-top:20px">Parts</div>`+K.map(k=>{const ko=k.b?BK[k.b]:null;const ks=k.b&&ko&&ko.T?synopsis(k,ko):(k.t==='book'?(SYN[k.b]||{}).book:'');const rb=['book','ch'].includes(k.t)?`<i class="rbk" style="background-image:${ribbon(spkOf(k))}"></i>`:'';return `<button class="kid" data-h="${esc(k.h)}" title="${esc(spkTitle(spkOf(k)).replace(' · ',''))}"><b class="${rb?'rbn':''}">${esc(title(k,ko))}${rb}</b><span>${esc(ks||'')}</span></button>`}).join('')}
+ $('main').innerHTML=h;window.scrollTo(0,0);motion(u)}
+
+function compactParts(u,o,K){const tile=k=>{const rb=['book','ch'].includes(k.t)?`<i style="background-image:${ribbon(spkOf(k))}"></i>`:'';return `<button class="ctl${k.t==='ch'?' cn':''}" data-h="${esc(k.h)}" title="${esc(spkTitle(spkOf(k)).replace(' · ',''))}"><b>${esc(k.t==='ch'?k.c:title(k,k.b?BK[k.b]:null))}</b>${rb}</button>`};
+ if(u.t==='book')return `<div class="kh" style="margin-top:16px">Chapters</div><div class="ctg cn">${K.map(tile).join('')}</div>`;
+ if(u.t==='all'){let og='';try{og=sessionStorage.getItem('rdGrp')||''}catch(_){}return IX.corpora.map((k,gi)=>{const bs=k.books;return `<details class="grp" data-g="${gi}"${String(gi)===og?' open':''}><summary><span>${esc(k.name)}</span><em>${bs.length} book${bs.length===1?'':'s'}</em></summary><div class="ctg">${bs.map(b=>tile(U.book(b))).join('')}</div></details>`}).join('')}
+ return `<div class="kh" style="margin-top:16px">${u.t==='test'?'Collections':'Books'}</div><div class="ctg">${K.map(tile).join('')}</div>`}
+document.addEventListener('toggle',ev=>{const d=ev.target;if(!d.matches||!d.matches('details.grp'))return;if(d.open){for(const x of document.querySelectorAll('details.grp'))if(x!==d)x.open=false;try{sessionStorage.setItem('rdGrp',d.dataset.g)}catch(_){}const b=document.getElementById('gbar'),r=document.getElementById('rdbar');const off=Math.max(b?b.getBoundingClientRect().bottom:0,r&&getComputedStyle(r).position==='sticky'?r.getBoundingClientRect().bottom:0)+8;requestAnimationFrame(()=>requestAnimationFrame(()=>{const y=Math.max(0,Math.round(d.getBoundingClientRect().top+scrollY-off));scrollTo({top:y,behavior:'smooth'});setTimeout(()=>{if(Math.abs(scrollY-y)>4)scrollTo({top:y})},650)}))}else if(![...document.querySelectorAll('details.grp')].some(x=>x.open)){try{sessionStorage.setItem('rdGrp','')}catch(_){}}},true);
+window.__lkS=null;window.lkSum=()=>{if(window.__lkS!=null)return window.__lkS;let v=null;try{v=sessionStorage.getItem('lkSum2')}catch(_){}if(v==null)try{v=localStorage.getItem('lkSum2')}catch(_){}return window.__lkS=v!=='0'};window.lkSetSum=v=>{window.__lkS=v;try{sessionStorage.setItem('lkSum2',v?'1':'0')}catch(_){}try{localStorage.setItem('lkSum2',v?'1':'0')}catch(_){}};
+window.addEventListener('lkSumToggle',()=>{const v=!window.lkSum();window.lkSetSum(v);const bar=()=>{const r=document.getElementById('rdbar');return r?Math.max(0,r.getBoundingClientRect().bottom):60};const lim=bar(),av=[...document.querySelectorAll('#main .vl[data-k]')].find(e=>e.getBoundingClientRect().bottom>lim+4),ak=av&&av.dataset.k,ao=av?av.getBoundingClientRect().top:0;render().then(()=>{const e=ak&&document.querySelector('#main .vl[data-k="'+ak+'"]');if(!e){scrollTo(0,0);return}const go=()=>scrollTo(0,Math.max(0,e.getBoundingClientRect().top+scrollY-ao));go();requestAnimationFrame(go);setTimeout(go,350)});let t=document.getElementById('sumtoast');if(!t){t=document.createElement('div');t.id='sumtoast';document.body.append(t)}t.textContent=v?'Summaries shown':'Summaries hidden';t.className='on';clearTimeout(window.__stt);window.__stt=setTimeout(()=>t.className='',1400)});
+var SPK={};const RIBO=['god','jesus','prophet','apostle','human','collective','other_being','collective_spirit'];
+const RIBC={god:'#9b1b30',jesus:'#ec4647',prophet:'#00b894',apostle:'#f2a600',human:'#4a9cf0',collective:'#1e3f99',other_being:'#a04fd8',collective_spirit:'#4c1d80'};
+function spkOf(k){const add=(a,c)=>{for(const t in c)a[t]=(a[t]||0)+c[t];return a};
+ if(k.t==='ch')return Object.assign({},(SPK[k.b]||{})[k.c]||{});
+ if(k.t==='sec'||k.t==='pas'){const o=BK[k.b];if(!o||!o.T)return{};const[a,z]=span(k,o);const r={};for(const p of o.es)if(p._s>=a&&p._s<=z){const sp=p.speaker;let t=sp&&typeof sp==='object'?sp.type:sp;if(t==='christ')t='jesus';t=t||'narrator';r[t]=(r[t]||0)+1}return r}
+ const bs=k.t==='book'?[k.b]:k.t==='corp'?GB(k.k):k.t==='test'?TESTS.find(t=>t[0]===k.k)[2].flatMap(GB):k.t==='all'?ORDER:[];const r={};for(const b of bs)for(const c of Object.values(SPK[b]||{}))add(r,c);return r}
+function ribbon(cnt,deg){let tot=0;for(const k in cnt)tot+=cnt[k];if(!tot)return 'none';let x=0;const st=[];for(const k of RIBO){const n=cnt[k]||0;if(!n)continue;st.push(`${RIBC[k]} ${(x/tot*100).toFixed(2)}% ${((x+n)/tot*100).toFixed(2)}%`);x+=n}if(!st.length)return 'none';if(x<tot)st.push(`transparent ${(x/tot*100).toFixed(2)}% 100%`);return `linear-gradient(${deg||90}deg,${st.join(',')})`}
+function spkTitle(cnt){const L={god:'God',jesus:'Jesus',prophet:'prophet',apostle:'apostle',human:'human',collective:'group of people',other_being:'other spiritual being',collective_spirit:'group of spiritual beings',narrator:'narrator'};let tot=0;for(const k in cnt)tot+=cnt[k];return tot?' · speakers: '+[...RIBO,'narrator'].filter(k=>cnt[k]).map(k=>`${L[k]} ${Math.round(cnt[k]/tot*100)}%`).join(', '):''}
+const SPKEY=`<div class="spkey" title="Colours show who speaks in each book or chapter, by share of passages">Speakers: ${['god','jesus','prophet','apostle','human','collective','other_being','collective_spirit'].map(k=>`<span><i style="background:${RIBC[k]}"></i>${{god:'God',jesus:'Jesus',prophet:'prophet',apostle:'apostle',human:'human',collective:'group of people',other_being:'spiritual being',collective_spirit:'group of spiritual beings'}[k]}</span>`).join('')}<span>narrator uncoloured</span></div>`;
+async function nbLabels(u){const pv=$('prev'),nx=$('next');const t0=u.h;const lab=async(b,d)=>{const n=await nb(u,d).catch(()=>null);if(cur.h!==t0)return;b.disabled=!n;b.dataset.lab=n?title(n,n.b?BK[n.b]:null):'';b.innerHTML=n?(d<0?'‹ <span>'+esc(b.dataset.lab)+'</span>':'<span>'+esc(b.dataset.lab)+'</span> ›'):(d<0?'‹':'›');b.title=n?(d<0?'Previous: ':'Next: ')+b.dataset.lab:''};lab(pv,-1);lab(nx,1)}
+const RANK={all:0,test:1,corp:2,book:3,ch:4,sec:5,pas:6};let PREVU=null;
+function motion(u){const m=$('main');let c='';if(PREVU&&PREVU.h!==u.h){const a=RANK[PREVU.t],b=RANK[u.t];c=b>a?'mvdn':b<a?'mvup':(window.__sd||1)>0?'mvnx':'mvpv'}window.__sd=0;PREVU=u;if(!c||matchMedia('(prefers-reduced-motion:reduce)').matches)return;m.classList.remove('mvdn','mvup','mvnx','mvpv');void m.offsetWidth;m.classList.add(c)}
+async function zTint(L,par){if(!window.lkDeg)return;const D=await window.lkDeg();const bar=document.querySelector('#tree .zbar');if(!bar)return;
+ const cnt=k=>{if(k.t==='pas')return D.deg[k.id]||0;if(k.t==='ch'||k.t==='sec'){const o=BK[k.b];if(!o)return 0;const[a,z]=span(k,o);let n=0;for(const p of o.es)if(p._s>=a&&p._s<=z)n+=D.deg[p.id]||0;return n}
+  const bs=k.t==='book'?[k.b]:k.t==='corp'?GB(k.k):k.t==='test'?TESTS.find(t=>t[0]===k.k)[2].flatMap(GB):[];return bs.reduce((a,b)=>a+(D.book[b]||0),0)};
+ const el=[...bar.querySelectorAll('.zseg')];const dn=el.map((e,i)=>cnt(L[i])/Math.max(1,+e.dataset.w));const mx=Math.max(...dn)||1;
+ el.forEach((e,i)=>{const a=.08+.8*Math.sqrt(dn[i]/mx);e.style.setProperty('--ld',a.toFixed(3));const n=cnt(L[i]);e.title+=n?` · ${n} link${n===1?'':'s'}`:' · no links'})}
+function zFly(from,to,then){const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;if(rm||!from||!to){then();return}
+ const d=document.createElement('div');d.id='zov';const st=(r)=>{d.style.left=r.left+'px';d.style.top=r.top+'px';d.style.width=r.width+'px';d.style.height=r.height+'px'};st(from);document.body.append(d);
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{st(to)}));setTimeout(()=>{then();setTimeout(()=>d.remove(),120)},300)}
+document.addEventListener('click',ev=>{const z=ev.target.closest&&ev.target.closest('#tree .zseg,#tree .zsrow');if(!z)return;const h=z.dataset.h;if(!h||h===cur.h)return;
+ ev.preventDefault();ev.stopPropagation();const bar=document.querySelector('#tree .zbar');
+ if(z.classList.contains('zseg')){if(z.classList.contains('on'))return;const B=bar.getBoundingClientRect();bar.classList.add('zfade');window.__zfx=document.querySelector('#tree .zseg.on')?null:'in';zFly(z.getBoundingClientRect(),{left:B.left,top:B.top,width:B.width,height:B.height},()=>{location.hash=h});return}
+ const row=document.querySelector(`#tree .zsrow[data-h="${CSS.escape(h)}"]`);if(!row||!bar){location.hash=h;return}
+ const lit=row.querySelector('.zsl.on')||row;bar.classList.add('zfade');window.__zfx='out';zFly(bar.getBoundingClientRect(),lit.getBoundingClientRect(),()=>{location.hash=h})},true);
+function allLinks(e){const out=[];for(const l of e.links||[])for(const t of l.to||[])out.push({id:t,dir:'cites',type:l.type,note:l.note,arg:l.argument});for(const l of e.inbound||[])out.push({id:l.from,dir:'cited by',type:l.type,note:l.note,arg:l.argument});return out}
+function linksHTML(e,sel){const A=allLinks(e);if(!A.length)return '<p class="note">This passage records no cross-references.</p>';
+ return `<div class="kh" style="margin-top:18px">Cross-references (${A.length}): select one to read both passages side by side</div><div class="lk">${A.map(x=>`<button class="occ${x.id===sel?' sel':''}" data-cmp="X:${esc(e.id)}|${esc(x.id)}"><span class="tag">${esc(x.dir)}</span><span class="tag">${esc(x.type)}</span><b>${esc(x.id.replace(/^(\w+)\.(\d+)\.(\d+).*/,(m,b,c,v)=>bname(b)+' '+c+':'+v))}</b> · ${esc(x.note||'')}</button>`).join('')}</div>`}
+function passHTML(b,o,e){let ow='',en='';for(let i=e._s;i<=e._e;i++){const k=o.keys[i];ow+=`<span class="vn">${esc(k.replace('.',':'))}</span>${wordsHTML(b,o,k)} `;en+=`<div class="vl" data-k="${k}"><span class="vn">${esc(k.replace('.',':'))}</span>${engHTML(b,o,k)}</div>`}
+ return `<h2 style="font-size:24px"><a href="#P:${esc(e.id)}" style="text-decoration:none">${esc(lbl(b,o,e._s,e._e))}</a></h2><p class="syn" style="font-size:16px">${esc(e.p2&&e.p2.synopsis||e.claim)}</p><div class="ft">${en}</div><div class="xw"><div class="${ENGONLY[b]?'':lang(b)==='he'?'he':'gr'}">${ow}</div></div><p><a class="btn" href="index.html#e-${esc(e.id.replace(/\./g,'-'))}">Matrix record</a></p>`}
+async function renderCmp(u){$('zoomrows').hidden=true;const ba=u.a.split('.')[0],bb=u.b.split('.')[0];const oa=await loadBook(ba),ob=await loadBook(bb);const ea=oa.es.find(x=>x.id===u.a),eb=ob.es.find(x=>x.id===u.b);
+ $('trail').innerHTML=`<button class="crumb" data-h="P:${esc(u.a)}">← Back to ${esc(ea?lbl(ba,oa,ea._s,ea._e):u.a)}</button>`;
+ if(!ea||!eb){$('main').innerHTML='<p class="note">One of these passages is not in the current edition.</p>';return}
+ $('gl').href='graph.html#e-'+u.a.replace(/\./g,'-');
+ $('main').innerHTML=`<div class="lkbox">${linksHTML(ea,u.b)}</div><div class="cmpt"><button class="on" data-cx="0">${esc(lbl(ba,oa,ea._s,ea._e))}</button><button data-cx="1">${esc(lbl(bb,ob,eb._s,eb._e))}</button></div><div class="cmp"><div>${passHTML(ba,oa,ea)}</div><div>${passHTML(bb,ob,eb)}</div></div>`;window.scrollTo(0,0);
+ const cp=$('main').querySelector('.cmp'),tb=[...$('main').querySelectorAll('.cmpt button')];for(const b of tb)b.onclick=ev=>{ev.stopPropagation();cp.scrollTo({left:+b.dataset.cx*cp.clientWidth,behavior:'smooth'})};cp.addEventListener('scroll',()=>{const i=Math.round(cp.scrollLeft/Math.max(1,cp.clientWidth));tb.forEach((b,j)=>b.classList.toggle('on',j===i))},{passive:true})}
+// words
+const BKN=i=>LEX.books[i];
+async function lexFor(l){if(!LEX[l])LEX[l]=await J(`data/lex_${l}.json`);return LEX[l]}
+async function openWord(b,v,i,push=true){const sd0=$('side');sd0.hidden=false;sd0.innerHTML='<p class="note">Loading the word index…</p>';if(!GL){try{GL=await J('data/gloss.json')}catch(_){GL={he:{},gr:{},fam:{}}}}const o=await loadBook(b);const w=o.W[v][i];const l=lang(b);const L=await lexFor(l);if(wtab==='sense'&&!TERMS){sd0.innerHTML='<p class="note">Loading the Pass 2 term logs…</p>';TERMS=await J('data/terms.json').catch(()=>({senses:{},roots:{},rootOf:{}}))}
+ if(push)WSTACK.push([b,v,i]);for(const x of document.querySelectorAll('.w.on'))x.classList.remove('on');for(const x of document.querySelectorAll(`.w[data-b="${b}"][data-v="${v}"][data-i="${i}"]`))x.classList.add('on');
+ const key=w[1],occ=L.lex[key]||[];const n=occ.length/3;const by={};for(let j=0;j<occ.length;j+=3){const bb=L.books[occ[j]];(by[bb]=by[bb]||[]).push([occ[j+1],occ[j+2]])}
+ const max=Math.max(...Object.values(by).map(x=>x.length));const tn={he:'the Hebrew Scriptures',nt:'the New Testament',dc:'the Apocrypha (Swete)'}[l];const ge=gEntry(b,w);const ol=l==='he'?'he':'gr';
+ let s=`<div style="display:flex;justify-content:space-between;gap:8px"><div><div style="font:600 22px 'Source Serif 4',serif">${esc(ge?ge[1]:'(no dictionary entry)')}</div><div><span class="${ol}" style="font-size:26px;direction:rtl">${esc(ge?ge[0]:w[0])}</span> ${ge&&ge[3]?`<i>${esc(ge[3])}</i>`:''}${ge&&ge[4]&&ge[4]!==ge[3]?` <span class="note">(say: ${esc(ge[4])})</span>`:''}</div><div class="note">In ${esc(bname(b))} ${esc(v.replace('.',':'))} the text has <span class="${ol}" style="font-size:17px">${esc(w[0])}</span>${w[2]?' · '+esc(w[2]):''}${key.startsWith('~')?' · no lemma in this edition; matched by spelling':''}</div></div><div style="flex:none">${WSTACK.length>1?'<button class="chip" id="wback">Back</button>':''}<button class="chip" id="wclose">Close</button></div></div>
+ ${LASTENG&&LASTENG.b===b&&LASTENG.k===v&&LASTENG.i===i?`<p style="background:#f6f7fa;border-left:3px solid var(--acc);padding:6px 10px;margin:8px 0">You selected the English “${esc(LASTENG.word)}”. It is matched to this ${l==='he'?'Hebrew':'Greek'} word${ge?`, whose dictionary sense is “${esc(ge[1])}”`:''}. ${ge&&!rend(ge).some(r=>stem(r)===stem(LASTENG.word.toLowerCase()))?'The dictionary does not list “'+esc(LASTENG.word)+'” among this word’s usual renderings, so the translation may render it as part of a phrase, or the match may be wrong: check the original words shown under the verse and select another if needed.':'The dictionary lists this English word among its renderings.'}</p>`:''}<div class="tabs"><button class="chip${wtab==='word'?' on':''}" data-tab="word">Glossary and usage</button><button class="chip${wtab==='root'?' on':''}" data-tab="root">Same root</button><button class="chip${wtab==='sense'?' on':''}" data-tab="sense">Same sense</button></div>`;
+ if(wtab==='word'){if(ge)s+=`<dl style="grid-template-columns:110px minmax(0,1fr);font-size:14px;margin:6px 0 12px"><dt>Definition</dt><dd>${esc(ge[5])}</dd><dt>Rendered in the KJV as</dt><dd>${esc(ge[6])}</dd><dt>Derivation</dt><dd>${esc(ge[7]||'none given')}</dd><dt>Source</dt><dd>Strong's dictionary, ${esc(ge[9])}</dd></dl>`;
+  s+=`<p><b>${n}</b> occurrences in ${tn}, in ${Object.keys(by).length} books. Select a book to read every occurrence in English; the English words that usually render it are highlighted.</p>`+Object.keys(by).map(bb=>`<button class="brow" data-ob="${bb}"><span>${esc(bname(bb))}</span><span><i style="width:${by[bb].length/max*100}%"></i></span><span>${by[bb].length}</span></button><div id="occ-${bb}"></div>`).join('')}
+ else if(wtab==='root'){const fam=ge&&GL.fam[ge[8]];if(!fam)s+=`<p class="note">Strong's dictionary derives no other word from the same root as this one.</p>`;else{const r=GL[ge[8][0]==='H'?'he':'gr'];s+=`<p>Words that Strong's dictionary derives from the same root, ${esc(ge[8])}. Select one to open it.</p>`+fam.map(([fl,fk])=>{const g=GL[fl][fk];const LL=LEX[fl==='he'?'he':l==='he'?'nt':l];const lk=fl==='he'?fk:g[0];const c=LL&&LL.lex[lk]?LL.lex[lk].length/3:0;return `<button class="occ" ${c?`data-first="${fl}|${esc(lk)}"`:''}><b>${esc(g[1])}</b> · <span class="${fl==='he'?'he':'gr'}" style="font-size:18px">${esc(g[0])}</span> <i>${esc(g[3])}</i> <span class="note">${c?c+' occurrences':'not in this testament'}</span></button>`}).join('')}}
+ else{const S=TERMS.senses[key]||[];s+=S.length?`<p>${S.length} sense records by Pass 2 analysts for this word, each with its passage.</p>`+S.map(t=>`<button class="occ" data-h="P:${esc(t.p)}"><b>${esc(t.ref||t.p)}</b> “${esc(t.gloss||'')}”<br>${esc(t.sense||'')}${t.certainty?` <span class="note">(certainty: ${esc(t.certainty)})</span>`:''}</button>`).join(''):`<p class="note">No Pass 2 analyst has recorded a sense for this word yet.</p>`}
+ const sd=$('side');sd.innerHTML=s;sd.dataset.key=key;sd.dataset.l=l;sd.scrollTop=0}
+async function occList(bb){const box=$('occ-'+bb);if(box.innerHTML){box.innerHTML='';return}const sd=$('side'),key=sd.dataset.key,L=LEX[sd.dataset.l];const o=await loadBook(bb);let h='';const R=rend(gEntry(bb,['',key]));
+ for(let j=0;j<L.lex[key].length;j+=3){if(L.books[L.lex[key][j]]!==bb)continue;const v=L.lex[key][j+1],i=L.lex[key][j+2],ws=o.W[v]||[];
+  h+=`<button class="occ" data-go="${bb}|${v}|${i}"><span class="note">${esc(v.replace('.',':'))}</span> ${(x=>x.h+(x.n?'':' <span class="note">[English rendering not identified]</span>'))(hlEng(((o.T[v]||[])[1])||'',R))} <span class="note">(<span class="${lang(bb)==='he'?'he':'gr'}" style="font-size:15px;display:inline">${esc((ws[i]||[''])[0])}</span>)</span></button>`}box.innerHTML=h}
+async function openFirst(fl,lk){const l=fl==='he'?'he':(cur.b&&lang(cur.b)==='dc'?'dc':'nt');const L=await lexFor(l);const o=L.lex[lk];if(!o)return;const b=L.books[o[0]];await loadBook(b);WSTACK.push([b,o[1],o[2]]);openWord(b,o[1],o[2],false)}
+async function goVerse(b,v,i){const o=await loadBook(b);const k=o.pos(v);const p=o.es.find(x=>x._s<=k&&x._e>=k);if(p){go(U.pas(b,p.id));setTimeout(()=>openWord(b,v,+i,false),400)}}
+let GL=null,LASTENG=null;const STOP=new Set('a an the of and or to in on up out be is it he she him his her they them we us you thy thee my me x by for with as at so not no all any also'.split(' '));
+function rend(ge){if(!ge)return [];return [...new Set(ge[6].toLowerCase().replace(/\[[^\]]*\]|\([^)]*\)/g,' ').match(/[a-z]+/g)||[])].filter(w=>w.length>2&&!STOP.has(w))}
+function hlEng(t,R){if(!R.length)return {h:esc(t),n:0};let n=0;const h=t.replace(/[A-Za-z]+/g,w=>{const lw=w.toLowerCase(),sw=stem(lw);const ok=R.some(r=>r===lw||stem(r)===sw||(sw.length>3&&r.length>3&&r.slice(0,4)===sw.slice(0,4)));if(ok){n++;return '\u0001'+w+'\u0002'}return w});return {h:esc(h).replace(/\u0001/g,'<mark>').replace(/\u0002/g,'</mark>'),n}}const plain=t=>String(t).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const gEntry=(b,w)=>{if(!GL)return null;if(lang(b)==='he')return GL.he[String(w[1]).replace(/\s*[a-z]$/,'')];return GL.gr[plain(w[1].replace(/^~/,''))]};
+const IRR={"begat":"beget","begot":"beget","begotten":"beget","bare":"bear","born":"bear","borne":"bear","spake":"speak","spoke":"speak","spoken":"speak","came":"come","went":"go","gone":"go","saw":"see","seen":"see","gave":"give","given":"give","took":"take","taken":"take","said":"say","saith":"say","made":"make","brought":"bring","sent":"send","slew":"slay","slain":"slay","knew":"know","known":"know","wrote":"write","written":"write","ate":"eat","eaten":"eat","sat":"sit","stood":"stand","fell":"fall","fallen":"fall","began":"begin","begun":"begin","arose":"arise","arisen":"arise","rose":"rise","risen":"rise","did":"do","done":"do","doth":"do","had":"have","hath":"have","was":"be","were":"be","been":"be","bought":"buy","sought":"seek","taught":"teach","thought":"think","told":"tell","found":"find","heard":"hear","held":"hold","led":"lead","left":"leave","lain":"lie","kept":"keep","slept":"sleep","wept":"weep","chose":"choose","chosen":"choose","drank":"drink","drunk":"drink","ran":"run","sang":"sing","sung":"sing","smote":"smite","smitten":"smite","threw":"throw","thrown":"throw","became":"become","forgave":"forgive","forgiven":"forgive","bound":"bind","built":"build","fled":"flee","fought":"fight","caught":"catch","felt":"feel","met":"meet","paid":"pay","laid":"lay","shewed":"shew","shewn":"shew","brake":"break","broke":"break","broken":"break","clave":"cleave","drew":"draw","drawn":"draw","grew":"grow","grown":"grow","hid":"hide","hidden":"hide","rode":"ride","ridden":"ride","shook":"shake","shaken":"shake","stole":"steal","stolen":"steal","strove":"strive","striven":"strive","sware":"swear","swore":"swear","sworn":"swear","tore":"tear","torn":"tear","understood":"understand","men":"man","women":"woman","children":"child","brethren":"brother","feet":"foot","teeth":"tooth","oxen":"ox","mice":"mouse","lice":"louse","wives":"wife","lives":"life","loaves":"loaf","sheaves":"sheaf","thieves":"thief"};const stem=t=>(IRR[t.toLowerCase()]||t.toLowerCase()).replace(/['’]s$/,'').replace(/(eth|est|ing|ed|es|s)$/,'');
+async function pickEng(b,k,btn){if(!GL){try{GL=await J('data/gloss.json')}catch(_){GL={he:{},gr:{}}}}const o=BK[b],ws=o.W[k]||[];if(!ws.length)return;
+ const line=btn.closest('.vl'),eb=[...line.querySelectorAll('[data-eng]')],ei=eb.indexOf(btn),ef=eb.length>1?ei/(eb.length-1):0,st=stem(btn.textContent);
+ let best=0,bs=-1;ws.forEach((w,i)=>{const g=gEntry(b,w);const of=ws.length>1?i/(ws.length-1):0;const pos=1-Math.abs(ef-of);let sc=pos*0.5;if(g&&st.length>1){const gw=g[2].split(' ');if(gw.some(x=>stem(x)===st))sc+=2;else if(st.length>3&&gw.some(x=>x.length>3&&x.slice(0,3)===st.slice(0,3)))sc+=1}if(sc>bs){bs=sc;best=i}});
+ const old=document.querySelector('.pick');if(old)old.remove();for(const x of document.querySelectorAll('.w.eon'))x.classList.remove('eon');btn.classList.add('eon');
+ const d=document.createElement('div');d.className='pick';
+ d.innerHTML=`<div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><span class="note">Original words of ${esc(bname(b))} ${esc(k.replace('.',':'))}, with a dictionary gloss under each. Select another word to study it instead.</span><button class="chip" data-close="1" aria-label="Close the original words">×</button></div><div class="il ${lang(b)==='he'?'ilr':''}">${ws.map((w,i)=>{const g=gEntry(b,w);return `<button class="w ilw" data-b="${b}" data-v="${k}" data-i="${i}"><span class="${lang(b)==='he'?'he':'gr'}" style="font-size:19px">${esc(w[0])}</span><small><i>${esc(g?g[3]:'')}</i><br>${esc(g?g[1]:'')}</small></button>`}).join('')}</div>`;
+ line.after(d);LASTENG={b,k,word:btn.textContent,i:best};openWord(b,k,best)}
+document.addEventListener('click',ev=>{const t=ev.target.closest('button,a');if(!t){const vl=ev.target.closest('.vl[data-mx]');if(vl&&vl.dataset.mx)location.href='index.html#e-'+vl.dataset.mx.replace(/\./g,'-');return}const d=t.dataset;
+ if(d.h){ev.preventDefault();location.hash=d.h;return}if(d.close){t.closest('.pick').remove();return}
+ if(d.b&&d.v!=null){openWord(d.b,d.v,+d.i);return}if(d.eng){const[b,k]=d.eng.split('|');pickEng(b,k,t);return}
+ if(d.tab){wtab=d.tab;const[b,v,i]=WSTACK[WSTACK.length-1];openWord(b,v,i,false);return}if(d.ob){occList(d.ob);return}if(d.first){const[fl,lk]=d.first.split('|');openFirst(fl,lk);return}if(d.cmp){location.hash=d.cmp;return}
+ if(d.go){const[b,v,i]=d.go.split('|');WSTACK.push([b,v,+i]);goVerse(b,v,i);return}
+ if(t.id==='wclose'){$('side').hidden=true;WSTACK=[];return}if(t.id==='wback'){WSTACK.pop();const[b,v,i]=WSTACK[WSTACK.length-1];if(cur.b!==b||!document.querySelector(`.w[data-b="${b}"][data-v="${v}"]`))goVerse(b,v,i);else openWord(b,v,i,false);return}
+ if(t.id==='up'&&d.h){location.hash=d.h}if(t.id==='prev')step(-1);if(t.id==='next')step(1)});
+$('main').addEventListener('click',ev=>{if(!$('main').classList.contains('tv'))return;const vl=ev.target.closest('.vl[data-mx]');if(!vl||!vl.dataset.mx)return;ev.preventDefault();ev.stopPropagation();try{sessionStorage.setItem('lkUnit',cur.h)}catch(_){}location.href='index.html#e-'+vl.dataset.mx.replace(/\./g,'-')},true);
+async function route(){const[hh,wk,wn]=decodeURIComponent(location.hash.slice(1)).split('~');cur=fromHash(hh);try{await render();if(wk){const ln=document.querySelector(`.vl[data-k="${wk}"]`);const bt=ln&&ln.querySelectorAll('[data-eng]')[+wn||0];if(bt){bt.scrollIntoView({block:'center'});pickEng(cur.b,wk,bt)}}}catch(err){$('main').innerHTML='<p class="note">This unit could not be shown: '+esc(err.message)+'</p>'}}
+(async()=>{try{IX=await J('data/index.json');SYN=await J('data/p2syn.json').catch(()=>({}));SPK=await J('data/spk.json').catch(()=>({}));BOOKS=await J('data/books.json').catch(()=>({}));
+ for(const c of IX.corpora){CNAME[c.key]=c.name;for(const b of c.books){CORP[b]=c.key;ORDER.push(b)}}
+ for(const b of ORDER)NAMES[b]=(NAMES0[b]||[b])[0];
+ addEventListener('hashchange',route);route()}catch(err){$('main').innerHTML='<p class="note">The data could not be loaded: '+esc(err.message)+'</p>'}})();
+</script>
+</body>
+</html>

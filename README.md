@@ -1,0 +1,56 @@
+# The Holy Bible matrix
+
+The Holy Bible matrix is a research database of the statements the biblical text makes about itself, about God, about humanity, about history and about reality. It covers 86 books: the 66 books of the Protestant canon, the Apocrypha, 1 Enoch and Jubilees. Each passage is read from the Hebrew, Aramaic or Greek text and records its speaker, literary form, purpose and priority statements, the cross-references the text itself makes, background notes, and the full original and English text. Books that Pass 2 has completed show their revised passages, sections and synopses at every level; every other book keeps its first reading, marked "Pass 1 (not yet revised)".
+
+This repository is the complete website. Every page, script, font and data file is in it: the site fetches no Bible, matrix or link data from anywhere, and the only outside addresses are ordinary links to other translations and reference sites.
+
+## Opening and hosting
+
+- **From disk:** open `index.html` in a current browser (Chrome, Edge, Firefox or Safari). No server is needed.
+- **On GitHub Pages:** push the repository, then choose Settings > Pages > Deploy from a branch, branch `main`, folder `/ (root)`. The empty `.nojekyll` file makes GitHub serve the files as they are.
+
+The site opens on the reading view.
+
+| Page | Contents |
+|---|---|
+| `read.html` | Reading: all of Scripture, testament, collection, book, chapter, section and passage. The Read button switches synopses on (cards with summaries) or off (compact book and chapter lists); the chapter text is the same in both. Swiping or hovering a linked verse shows its cross-references. |
+| `index.html` | The matrix: the full record of each passage, with search and filters |
+| `graph.html` | Network graph of the cross-references: the whole canon as a ring, and each book, chapter, section and passage with what it cites and what cites it |
+| `formulas.html` | Quotations, formula citations and fulfilments recorded by the analysts |
+| `words.html`, `words2.html` | Glossaries of original-language terms |
+| `kinds.html` | Glossary of passage forms and contents |
+| `idioms.html` | Appendix of idioms |
+
+## How it is built
+
+- `site.js` holds the shared toolbar (Back, Read, Graph, Matrix and the menu), the one Back history and the one unit identity that every view keeps; `links.js` draws the cross-references beside the text; `graph_p2.js` and `p2ui.js` add the Pass 2 fields to the graph and the matrix.
+- Each data file is stored once, as `data/X.js`, which places the JSON text in `window.__D`. `offline.js` answers each page's request for `data/X.json` from that file and refuses any request to another site.
+- The fonts (Source Serif 4, Source Sans 3, Frank Ruhl Libre, GFS Didot, Noto Serif, Noto Serif Hebrew; SIL Open Font License) are in `fonts/`.
+
+The `tools/` folder holds the scripts that produce the data, not the pages. When more books finish Pass 2, the data is rebuilt into a working folder of JSON files and then packed into `data/`:
+
+```
+python3 tools/pass2.py PASS1_BUILD PASS2_WORK BUILD      # merge Pass 2 records into the Pass 1 data
+python3 tools/reader_data.py BUILD WORDS_DIR PASS2_WORK   # word index for the reading view
+python3 tools/gloss.py BUILD STRONGS_DIR                  # dictionary glosses for the reading view
+python3 tools/spk.py BUILD                                # speaker ribbons
+python3 tools/anchors.py BUILD                            # verse anchors of each cross-reference
+python3 tools/formulas.py BUILD                           # writes BUILD/formulas.html; copy it into this folder
+python3 tools/build.py BUILD                              # pack BUILD/data/*.json into data/*.js
+```
+
+## Texts and their sources
+
+| Text | Source | Status |
+|---|---|---|
+| Hebrew and Aramaic Old Testament | Westminster Leningrad Codex, via the [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb) | CC BY 4.0 |
+| Greek New Testament | [SBL Greek New Testament](https://sblgnt.com/), via [MorphGNT](https://github.com/morphgnt/sblgnt) | CC BY 4.0 (SBLGNT text), CC BY-SA (MorphGNT analysis) |
+| Word index (lemmas and morphology) | OSHB and MorphGNT as above; for the Apocrypha, Swete's text has no lemmas, so its words are matched by spelling | As above |
+| Dictionary glosses in the reading view | James Strong's Hebrew and Greek dictionaries (1890), JSON edition by [Open Scriptures](https://github.com/openscriptures/strongs) | Public domain text; CC BY-SA (JSON edition) |
+| Greek of the Apocrypha | H. B. Swete, *The Old Testament in Greek*, via [nathans/lxx-swete](https://github.com/nathans/lxx-swete) | CC BY-SA 4.0 (OCR-derived digital text) |
+| English Old Testament | JPS Tanakh 1917, from the [eBible.org](https://ebible.org/) corpus | Public domain |
+| English New Testament | American Standard Version 1901 | Public domain |
+| English Apocrypha | King James Version 1611 Apocrypha; Updated Brenton ([eng-englxxup](https://ebible.org/study/content/texts/englxxup/about.html)) for Tobit, Greek Esther, 3 and 4 Maccabees and the Prayer of Manasseh | Public domain |
+| 1 Enoch and Jubilees | R. H. Charles, English translations, via [scrollmapper/bible_databases_deuterocanonical](https://github.com/scrollmapper/bible_databases_deuterocanonical) | Public domain |
+
+The passage records, notes and cross-references are the work of the project and are working readings, not conclusions; flagged passages await review. Because the Swete Greek text is licensed CC BY-SA, redistributions of this data should keep that licence and its attribution.
