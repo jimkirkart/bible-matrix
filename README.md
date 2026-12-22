@@ -27,6 +27,28 @@ The site opens on the reading view.
 - `working-directory/` holds the log of all work: the analysts' notes for every book, sources, research, instructions and archive. It is visible in the repository but never appears in the website. Its [README](working-directory/README.md) states where each kind of note is written.
 - `tools/` holds the scripts that produce the data.
 
+## Branches
+
+`main` holds the current published version. No work is done directly on it. There are three kinds of branch:
+
+| Branch | Made from | Used for | Merged into |
+|---|---|---|---|
+| `pass3` (one per pass) | `main` | The whole pass. Material that concerns the pass as a whole (instructions, specification, facts) is committed here directly. | `main`, when the pass is complete |
+| `pass3-john` (one per book in a pass) | `pass3` | The work on one book. The analyst writes only in that book's folder under `working-directory/source/`. | `pass3`, when the book is done |
+| `site/<change>`, such as `site/graph-phone-size` | `main` | One requested change to the website, made in its own worktree | `main`, when the change is accepted |
+
+After a pass is merged, the next pass gets a new branch made from `main`. The names use a hyphen (`pass3-john`) because Git cannot hold both a branch `pass3` and a branch `pass3/john`.
+
+A worktree is a second folder attached to the same repository, with its own branch checked out. It allows the website to be changed without disturbing the work of the pass in the main folder. From the repository folder:
+
+```
+git worktree add ../holy-bible-matrix-site-graph-phone-size -b site/graph-phone-size main
+```
+
+After the change has been merged, `git worktree remove ../holy-bible-matrix-site-graph-phone-size` removes that second folder. The branch and its commits remain.
+
+Commit after every completed work item. A commit is backed up only once it has been pushed to GitHub.
+
 ## Deployment and releases
 
 Each merge into `main` runs `.github/workflows/pages.yml`, which does two things:

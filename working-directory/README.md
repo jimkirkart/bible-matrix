@@ -28,6 +28,14 @@ Within a book's folder:
 2. Add to a log only at its end.
 3. Write notes that a reader who was not present can follow.
 
+## Branches
+
+- **Work on one book** is done on that book's branch, such as `pass3-john`, made from the pass branch. The analyst writes only in that book's folder. The branch is merged into the pass branch when the book is done.
+- **Material that concerns the whole pass** (instructions, specification, facts) is committed on the pass branch itself, such as `pass3`.
+- **`main`** receives the pass branch when the pass is complete. Nothing is written on `main` directly.
+
+Before writing, run `git branch --show-current` and confirm that the branch is the right one. The full scheme is in the [repository README](../README.md#branches).
+
 ## Origin of the files
 
 [MANIFEST.md](MANIFEST.md) gives the original location and checksum of every file that was moved here on 22 December 2026.
