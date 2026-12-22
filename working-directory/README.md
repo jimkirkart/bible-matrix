@@ -34,6 +34,8 @@ Within a book's folder:
 - **Material that concerns the whole pass** (instructions, specification, facts) is committed on the pass branch itself, such as `pass3`.
 - **`main`** receives the pass branch when the pass is complete. Nothing is written on `main` directly.
 
+- **The laptop holds two working folders and no others:** `holy-bible-matrix-site` for content and `holy-bible-matrix-web` for website changes and their preview. Never create another folder, worktree or copy of the repository or the website there, for any purpose. See [Two working folders](../README.md#two-working-folders).
+
 Before writing, run `git branch --show-current` and confirm that the branch is the right one. The full scheme is in the [repository README](../README.md#branches).
 
 ## Origin of the files
