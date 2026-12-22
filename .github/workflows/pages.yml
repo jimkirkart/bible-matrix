@@ -1,5 +1,5 @@
-# Runs on every merge into main. It publishes the website to GitHub Pages and
-# releases the same files as a zip. Only the pages, scripts, data/ and fonts/
+# Runs on every merge into main. It publishes the website to GitHub Pages (through
+# deploy.yml) and releases the same files as a zip. Only the pages, scripts, data/ and fonts/
 # are used. working-directory/ is never checked out, built, deployed or zipped.
 name: Publish website
 
@@ -28,9 +28,6 @@ jobs:
           cp -r ./*.html ./*.js data fonts holy-bible-matrix-site/
           test ! -e holy-bible-matrix-site/working-directory
           zip -qr holy-bible-matrix-site.zip holy-bible-matrix-site
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: holy-bible-matrix-site
       - uses: actions/upload-artifact@v7
         with:
           name: website-zip
@@ -39,20 +36,12 @@ jobs:
 
   deploy:
     needs: build
-    runs-on: ubuntu-latest
+    uses: ./.github/workflows/deploy.yml
     permissions:
+      actions: write
+      contents: read
       pages: write
       id-token: write
-    concurrency:
-      group: pages
-      cancel-in-progress: false
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v5
 
   release:
     needs: build
